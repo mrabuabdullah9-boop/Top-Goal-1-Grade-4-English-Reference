@@ -1,0 +1,2133 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Saudi Top Goal 1 • Grade 4 — First Semester | Prepared by Mr. Khalil Mohammed</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&amp;family=Playfair+Display:ital,wght@0,700;1,600;1,700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --navy-950: #060d1f;
+    --navy-900: #0b1936;
+    --blue-800: #1e3a8a;
+    --blue-600: #2563eb;
+    --blue-500: #3b82f6;
+    --teal-700: #0f766e;
+    --teal-500: #14b8a6;
+    --gold-500: #eab308;
+    --gold-400: #facc15;
+    --gold-300: #fde047;
+    --gold-soft: #fef9c3;
+    --bg: #eef2f7;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #dce4ee;
+    --success: #15803d;
+    --success-bg: #dcfce7;
+    --danger: #b91c1c;
+    --danger-bg: #fee2e2;
+    --shadow-lg: 0 20px 38px -12px rgba(6, 13, 31, 0.14), 0 8px 16px -8px rgba(6, 13, 31, 0.06);
+    --shadow-md: 0 10px 22px -6px rgba(15, 23, 42, 0.08), 0 4px 8px -4px rgba(15, 23, 42, 0.04);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background: radial-gradient(circle at top right, #e0e7ff 0%, var(--bg) 42%, #e6fffa 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: 'Plus Jakarta Sans', 'Alexandria', 'Segoe UI', Tahoma, sans-serif;
+    line-height: 1.65;
+    min-height: 100vh;
+  }
+
+  /* Deep-Sea Sail & Horizon Hero Header */
+  header.hero {
+    background: radial-gradient(circle at 82% 20%, rgba(56, 189, 248, 0.24) 0%, transparent 45%),
+                radial-gradient(circle at 15% 85%, rgba(20, 184, 166, 0.22) 0%, transparent 48%),
+                linear-gradient(135deg, #040b1a 0%, #0b2447 45%, #114b5f 82%, #0d3b66 100%);
+    color: #ffffff;
+    padding: 38px 22px 54px;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 2px solid rgba(250, 204, 21, 0.5);
+  }
+
+  /* Flowing Nautical Sail Waves SVG Backdrop */
+  .hero-waves {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 0.42;
+    z-index: 1;
+  }
+
+  .hero-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1.38fr 0.82fr;
+    gap: 28px;
+    align-items: center;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(250, 204, 21, 0.38);
+    padding: 5px 15px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    margin-bottom: 12px;
+    color: var(--gold-300);
+  }
+
+  .hero-copy h1 {
+    font-size: 2.18rem;
+    font-weight: 800;
+    line-height: 1.22;
+    margin-bottom: 10px;
+    letter-spacing: -0.4px;
+    text-shadow: 0 2px 14px rgba(2, 8, 23, 0.45);
+  }
+
+  .hero-copy p {
+    font-size: 0.98rem;
+    color: rgba(241, 245, 249, 0.92);
+    max-width: 650px;
+    margin-bottom: 16px;
+  }
+
+  /* Smart Unit Progress Bar inside Hero */
+  .hero-progress-wrap {
+    background: rgba(6, 15, 36, 0.55);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    border-radius: 14px;
+    padding: 11px 16px;
+    max-width: 610px;
+  }
+
+  .hero-progress-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #e2e8f0;
+    margin-bottom: 6px;
+    gap: 10px;
+  }
+
+  .hero-progress-pct {
+    color: var(--gold-300);
+    font-weight: 800;
+  }
+
+  .hero-progress-track {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .hero-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #38bdf8 0%, #2dd4bf 55%, #facc15 100%);
+    border-radius: 999px;
+    transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* Glassmorphic Spotlight Signature Card */
+  .signature-card {
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.16) 0%, rgba(15, 23, 42, 0.42) 100%);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 18px 26px;
+    text-align: center;
+    border: 1.5px solid rgba(250, 204, 21, 0.65);
+    box-shadow: 0 18px 36px rgba(2, 6, 23, 0.45), 0 0 28px rgba(56, 189, 248, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+    position: relative;
+    max-width: 340px;
+    justify-self: end;
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+  }
+
+  .signature-card:hover {
+    transform: translateY(-3px);
+    border-color: #fde047;
+    box-shadow: 0 22px 42px rgba(2, 6, 23, 0.55), 0 0 36px rgba(250, 204, 21, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  }
+
+  .sig-row-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #cbd5e1;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 3px;
+  }
+
+  .star-gold {
+    color: #facc15;
+    font-size: 0.95rem;
+    line-height: 1;
+    filter: drop-shadow(0 0 6px rgba(250, 204, 21, 0.6));
+  }
+
+  .sig-name {
+    font-family: 'Playfair Display', 'Georgia', 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 1.34rem;
+    color: #ffffff;
+    text-shadow: 0 2px 10px rgba(250, 204, 21, 0.3);
+    line-height: 1.32;
+    margin: 4px 0 6px;
+    letter-spacing: 0.3px;
+  }
+
+  .sig-star-bottom {
+    color: #facc15;
+    font-size: 0.95rem;
+    line-height: 1;
+    filter: drop-shadow(0 0 6px rgba(250, 204, 21, 0.6));
+  }
+
+  /* Sticky Control Bar */
+  .controls-bar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+  }
+
+  .controls-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .unit-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .tab-btn {
+    border: 1px solid var(--border);
+    background: #f8fafc;
+    color: var(--text);
+    padding: 8px 13px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.86rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .tab-btn:hover {
+    background: #e0e7ff;
+    border-color: var(--blue-500);
+    transform: translateY(-1px);
+  }
+
+  .tab-btn.active {
+    background: linear-gradient(135deg, var(--blue-800), var(--blue-600));
+    color: #ffffff;
+    border-color: var(--blue-800);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+  }
+
+  .tools-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .search-wrap {
+    display: inline-flex;
+    align-items: center;
+    background: #ffffff;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 2px 6px 2px 12px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+
+  .search-wrap:focus-within {
+    border-color: var(--blue-600);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+  }
+
+  .search-box {
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+    width: 195px;
+    padding: 6px 4px;
+    background: transparent;
+    color: var(--text);
+  }
+
+  .voice-btn {
+    border: none;
+    background: #eff6ff;
+    color: var(--blue-800);
+    border-radius: 8px;
+    width: 34px;
+    height: 32px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+  }
+
+  .voice-btn:hover {
+    background: var(--blue-600);
+    color: #ffffff;
+  }
+
+  .voice-btn.listening {
+    background: #dc2626;
+    color: #ffffff;
+    animation: pulseMic 1.1s infinite;
+  }
+
+  @keyframes pulseMic {
+    0% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.55); }
+    70% { box-shadow: 0 0 0 9px rgba(220, 38, 38, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0); }
+  }
+
+  .voice-status {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--teal-700);
+    min-width: 10px;
+  }
+
+  .tool-btn {
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.84rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.2s ease;
+  }
+
+  .tool-btn:hover {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+  }
+
+  .tool-btn.active-toggle {
+    background: var(--gold-soft);
+    border-color: var(--gold-500);
+    color: #854d0e;
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1220px;
+    margin: 28px auto;
+    padding: 0 18px 64px;
+  }
+
+  .unit-banner {
+    background: var(--card);
+    border-left: 6px solid var(--blue-800);
+    border-radius: 16px;
+    padding: 22px 26px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .unit-banner h2 {
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: var(--blue-800);
+  }
+
+  .ar-subtitle {
+    display: block;
+    font-family: 'Alexandria', sans-serif;
+    font-size: 1.02rem;
+    color: var(--teal-700);
+    font-weight: 700;
+    margin-top: 2px;
+  }
+
+  .unit-stats {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .stat-pill {
+    background: #eff6ff;
+    color: var(--blue-800);
+    border: 1px solid #bfdbfe;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 800;
+  }
+
+  .section-card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+  }
+
+  .section-title {
+    font-size: 1.18rem;
+    font-weight: 800;
+    color: var(--text);
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f1f5f9;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .section-tag {
+    font-size: 0.78rem;
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-weight: 800;
+  }
+
+  /* Vocabulary Cards */
+  .vocab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+    gap: 15px;
+  }
+
+  .vocab-card {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 15px 17px;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .vocab-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--blue-500);
+    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.11);
+  }
+
+  .vocab-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+
+  .word-en {
+    font-size: 1.12rem;
+    font-weight: 800;
+    color: var(--blue-800);
+  }
+
+  .pos-tag {
+    font-size: 0.72rem;
+    background: #e2e8f0;
+    color: #334155;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-weight: 800;
+    margin-left: 6px;
+  }
+
+  .word-ar {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--teal-700);
+    direction: rtl;
+    text-align: right;
+    margin-bottom: 8px;
+  }
+
+  .word-def {
+    font-size: 0.85rem;
+    color: var(--muted);
+    border-top: 1px dashed #cbd5e1;
+    padding-top: 7px;
+  }
+
+  .speak-btn {
+    background: #eff6ff;
+    color: var(--blue-800);
+    border: 1px solid #bfdbfe;
+    border-radius: 9px;
+    padding: 5px 10px;
+    font-size: 0.84rem;
+    font-weight: 800;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.16s ease;
+    flex-shrink: 0;
+  }
+
+  .speak-btn:hover {
+    background: var(--blue-800);
+    color: #ffffff;
+    border-color: var(--blue-800);
+  }
+
+  .speak-btn:active {
+    transform: scale(0.95);
+  }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+  }
+
+  th {
+    background: var(--navy-900);
+    color: #ffffff;
+    padding: 12px 15px;
+    font-size: 0.9rem;
+    font-weight: 800;
+  }
+
+  td {
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.94rem;
+    vertical-align: middle;
+  }
+
+  tr:nth-child(even) td {
+    background: #f8fafc;
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+
+  .cell-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .ar-inline {
+    font-family: 'Alexandria', sans-serif;
+    color: var(--teal-700);
+    font-weight: 700;
+    font-size: 0.88rem;
+    display: block;
+    margin-top: 2px;
+  }
+
+  /* Prepositions */
+  .prep-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 12px;
+  }
+
+  .prep-item {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--teal-700);
+    border-radius: 12px;
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .prep-en {
+    font-weight: 800;
+    color: var(--text);
+    font-size: 0.98rem;
+  }
+
+  .prep-ar {
+    font-family: 'Alexandria', sans-serif;
+    color: var(--teal-700);
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-top: 2px;
+  }
+
+  /* Hide Arabic Mode */
+  body.hide-arabic .word-ar,
+  body.hide-arabic .ar-inline,
+  body.hide-arabic .prep-ar,
+  body.hide-arabic .ar-subtitle {
+    filter: blur(6px);
+    user-select: none;
+    transition: filter 0.2s ease;
+  }
+
+  body.hide-arabic .word-ar:hover,
+  body.hide-arabic .ar-inline:hover,
+  body.hide-arabic .prep-ar:hover {
+    filter: none;
+  }
+
+  /* Interactive Quiz */
+  .quiz-box {
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    border: 2px solid #cbd5e1;
+    border-radius: 18px;
+    padding: 26px;
+    margin-top: 28px;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .quiz-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid #e2e8f0;
+  }
+
+  .quiz-header h3 {
+    font-size: 1.32rem;
+    font-weight: 800;
+    color: var(--blue-800);
+  }
+
+  .progress-pill {
+    background: #eff6ff;
+    color: var(--blue-800);
+    border: 1px solid #bfdbfe;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 800;
+    font-size: 0.88rem;
+  }
+
+  .q-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin-bottom: 14px;
+    transition: border-color 0.2s ease;
+  }
+
+  .q-card.card-correct {
+    border-color: var(--success);
+    background: #f0fdf4;
+  }
+
+  .q-card.card-wrong {
+    border-color: var(--danger);
+    background: #fef2f2;
+  }
+
+  .q-card.card-unanswered {
+    border-color: #f59e0b;
+    background: #fffbeb;
+  }
+
+  .q-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .q-text {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text);
+  }
+
+  .options-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px;
+  }
+
+  .opt-btn {
+    text-align: left;
+    padding: 10px 14px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    background: #f8fafc;
+    color: var(--text);
+    font-size: 0.93rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.16s ease;
+  }
+
+  .opt-btn:hover:not(:disabled) {
+    background: #e0e7ff;
+    border-color: var(--blue-500);
+  }
+
+  .opt-btn.selected {
+    background: #dbeafe;
+    border-color: var(--blue-800);
+    color: var(--blue-900);
+    box-shadow: inset 0 0 0 1px var(--blue-800);
+  }
+
+  .opt-btn.correct-ans {
+    background: var(--success-bg) !important;
+    border-color: var(--success) !important;
+    color: #14532d !important;
+    font-weight: 800;
+  }
+
+  .opt-btn.wrong-ans {
+    background: var(--danger-bg) !important;
+    border-color: var(--danger) !important;
+    color: #7f1d1d !important;
+  }
+
+  .q-feedback {
+    margin-top: 10px;
+    font-size: 0.88rem;
+    font-weight: 700;
+  }
+
+  .quiz-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-top: 16px;
+  }
+
+  .check-btn {
+    background: linear-gradient(135deg, var(--blue-800), var(--blue-600));
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 11px;
+    font-weight: 800;
+    font-size: 0.96rem;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.28);
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+
+  .check-btn:hover {
+    transform: translateY(-1px);
+    opacity: 0.96;
+  }
+
+  .reset-btn {
+    background: #ffffff;
+    color: var(--teal-700);
+    border: 2px solid var(--teal-700);
+    padding: 10px 20px;
+    border-radius: 11px;
+    font-weight: 800;
+    font-size: 0.94rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .reset-btn:hover {
+    background: var(--teal-700);
+    color: #ffffff;
+  }
+
+  .result-banner {
+    margin-top: 18px;
+    padding: 16px 20px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #eff6ff 0%, #f0fdf4 100%);
+    border: 1.5px solid #93c5fd;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .result-score {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--blue-800);
+  }
+
+  .result-msg {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--success);
+  }
+
+  footer.site-footer {
+    text-align: center;
+    padding: 26px 20px;
+    color: var(--muted);
+    font-size: 0.9rem;
+    border-top: 1px solid var(--border);
+    background: #ffffff;
+  }
+
+
+  /* Distinct color identity per unit tab */
+  .tab-btn.u-unit1 { background: linear-gradient(135deg, #eff6ff, #dbeafe); border-color: #93c5fd; color: #1e3a8a; }
+  .tab-btn.u-unit2 { background: linear-gradient(135deg, #f0fdfa, #ccfbf1); border-color: #5eead4; color: #0f766e; }
+  .tab-btn.u-unit3 { background: linear-gradient(135deg, #fffbeb, #fef3c7); border-color: #fcd34d; color: #92400e; }
+  .tab-btn.u-unit4 { background: linear-gradient(135deg, #f0fdf4, #dcfce7); border-color: #86efac; color: #166534; }
+  .tab-btn.u-unit5 { background: linear-gradient(135deg, #f5f3ff, #ede9fe); border-color: #c4b5fd; color: #5b21b6; }
+  .tab-btn.u-unit6 { background: linear-gradient(135deg, #fff1f2, #ffe4e6); border-color: #fda4af; color: #9f1239; }
+  .tab-btn.u-expansion { background: linear-gradient(135deg, #ecfeff, #cffafe); border-color: #67e8f9; color: #155e75; }
+
+  .tab-btn.u-unit1.active { background: linear-gradient(135deg, #1d4ed8, #2563eb); border-color: #1e40af; color: #ffffff; box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35); }
+  .tab-btn.u-unit2.active { background: linear-gradient(135deg, #0f766e, #0d9488); border-color: #115e59; color: #ffffff; box-shadow: 0 6px 16px rgba(13, 148, 136, 0.35); }
+  .tab-btn.u-unit3.active { background: linear-gradient(135deg, #b45309, #d97706); border-color: #92400e; color: #ffffff; box-shadow: 0 6px 16px rgba(217, 119, 6, 0.35); }
+  .tab-btn.u-unit4.active { background: linear-gradient(135deg, #15803d, #16a34a); border-color: #166534; color: #ffffff; box-shadow: 0 6px 16px rgba(22, 163, 74, 0.35); }
+  .tab-btn.u-unit5.active { background: linear-gradient(135deg, #6d28d9, #7c3aed); border-color: #5b21b6; color: #ffffff; box-shadow: 0 6px 16px rgba(124, 58, 237, 0.35); }
+  .tab-btn.u-unit6.active { background: linear-gradient(135deg, #be123c, #e11d48); border-color: #9f1239; color: #ffffff; box-shadow: 0 6px 16px rgba(225, 29, 72, 0.35); }
+  .tab-btn.u-expansion.active { background: linear-gradient(135deg, #0e7490, #06b6d4); border-color: #155e75; color: #ffffff; box-shadow: 0 6px 16px rgba(6, 182, 212, 0.35); }
+
+  .search-lang-btn {
+    border: none;
+    background: linear-gradient(135deg, #1e3a8a, #0f766e);
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 5px 9px;
+    font-size: 0.76rem;
+    font-weight: 800;
+    cursor: pointer;
+    margin-right: 4px;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+    white-space: nowrap;
+  }
+
+  .search-lang-btn:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
+  }
+
+  .search-lang-btn.ar-mode {
+    background: linear-gradient(135deg, #b45309, #d97706);
+  }
+
+  /* Distinct color styling for each control button */
+  #speedBtn {
+    background: linear-gradient(135deg, #f0fdfa, #ccfbf1);
+    border-color: #5eead4;
+    color: #0f766e;
+  }
+  #speedBtn:hover {
+    background: linear-gradient(135deg, #ccfbf1, #99f6e4);
+  }
+  #speedBtn.active-toggle {
+    background: linear-gradient(135deg, #0f766e, #0d9488);
+    border-color: #115e59;
+    color: #ffffff;
+  }
+
+  #hideArBtn {
+    background: linear-gradient(135deg, #fefce8, #fef08a);
+    border-color: #facc15;
+    color: #854d0e;
+  }
+  #hideArBtn:hover {
+    background: linear-gradient(135deg, #fef08a, #fde047);
+  }
+  #hideArBtn.active-toggle {
+    background: linear-gradient(135deg, #ca8a04, #eab308);
+    border-color: #854d0e;
+    color: #ffffff;
+  }
+
+  .check-btn {
+    background: linear-gradient(135deg, #1d4ed8, #2563eb) !important;
+  }
+
+  .reset-btn {
+    background: linear-gradient(135deg, #fff1f2, #ffe4e6) !important;
+    color: #be123c !important;
+    border-color: #fda4af !important;
+  }
+  .reset-btn:hover {
+    background: linear-gradient(135deg, #be123c, #e11d48) !important;
+    color: #ffffff !important;
+    border-color: #9f1239 !important;
+  }
+
+  @media (max-width: 900px) {
+    .hero-inner {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+    .hero-copy p {
+      margin: 0 auto;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .hero-copy h1 {
+      font-size: 1.58rem;
+    }
+    .search-box {
+      width: 145px;
+    }
+    .quiz-box {
+      padding: 18px;
+    }
+  }
+
+  /* Accent & Focus Mode Buttons */
+  #accentBtn {
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+    border-color: #93c5fd;
+    color: #1e40af;
+  }
+  #accentBtn:hover {
+    background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+  }
+  #accentBtn.uk-mode {
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    border-color: #4338ca;
+    color: #ffffff;
+  }
+
+  #focusBtn {
+    background: linear-gradient(135deg, #f5f3ff, #ede9fe);
+    border-color: #c4b5fd;
+    color: #5b21b6;
+  }
+  #focusBtn:hover {
+    background: linear-gradient(135deg, #ede9fe, #ddd6fe);
+  }
+  #focusBtn.active-toggle {
+    background: linear-gradient(135deg, #6d28d9, #7c3aed);
+    border-color: #5b21b6;
+    color: #ffffff;
+  }
+
+  /* Focus Mode Layout */
+  body.focus-mode header.hero,
+  body.focus-mode footer.site-footer,
+  body.focus-mode .unit-stats {
+    display: none;
+  }
+  body.focus-mode .container {
+    max-width: 860px;
+    margin-top: 16px;
+  }
+  body.focus-mode .vocab-grid {
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  }
+
+  /* Flip Flashcard Styling & Active Speaking Glow */
+  .vocab-card {
+    cursor: pointer;
+    position: relative;
+  }
+  .vocab-card.speaking-now,
+  .q-card.speaking-now,
+  tr.speaking-now td,
+  .prep-item.speaking-now {
+    box-shadow: 0 0 0 2.5px #2563eb, 0 10px 24px rgba(37, 99, 235, 0.2) !important;
+    background: #eff6ff !important;
+    transition: all 0.2s ease;
+  }
+
+  .card-flip-hint {
+    font-size: 0.72rem;
+    color: #64748b;
+    font-weight: 700;
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .vocab-card.flipped {
+    background: linear-gradient(145deg, #0b2447 0%, #114b5f 100%);
+    color: #ffffff;
+    border-color: #38bdf8;
+  }
+  .vocab-card.flipped .word-en {
+    color: #fde047;
+  }
+  .vocab-card.flipped .pos-tag {
+    background: rgba(255, 255, 255, 0.16);
+    color: #e0f2fe;
+  }
+  .vocab-card.flipped .word-ar {
+    color: #5eead4;
+  }
+  .vocab-card.flipped .word-def {
+    color: #f8fafc;
+    font-size: 0.94rem;
+    font-weight: 600;
+    border-top-color: rgba(255, 255, 255, 0.22);
+  }
+  .vocab-card.flipped .card-flip-hint {
+    color: #bae6fd;
+  }
+  .vocab-card.flipped .speak-btn {
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.35);
+  }
+
+  .mastered-badge {
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #dcfce7;
+    color: #15803d;
+    font-weight: 800;
+  }
+
+  /* Automatic Mistakes Review Bank */
+  .mistakes-bank {
+    margin-top: 20px;
+    background: #fffbeb;
+    border: 2px solid #f59e0b;
+    border-radius: 16px;
+    padding: 20px;
+  }
+  .mistakes-bank-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1.5px solid #fde68a;
+  }
+  .mistakes-bank-header h4 {
+    color: #92400e;
+    font-size: 1.08rem;
+    font-weight: 800;
+  }
+  .retry-mistakes-btn {
+    background: linear-gradient(135deg, #d97706, #f59e0b);
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-weight: 800;
+    font-size: 0.85rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(217, 119, 6, 0.28);
+  }
+  .retry-mistakes-btn:hover {
+    opacity: 0.94;
+  }
+  .mistake-item {
+    background: #ffffff;
+    border: 1px solid #fcd34d;
+    border-radius: 12px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+  }
+  .mistake-item:last-child {
+    margin-bottom: 0;
+  }
+  .mistake-q {
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+  }
+  .mistake-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 0.86rem;
+    font-weight: 700;
+  }
+
+
+  .grammar-section {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--teal-700);
+  }
+  .grammar-intro {
+    background: #f0fdfa;
+    border-left: 4px solid var(--teal-700);
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 18px;
+    font-size: 0.94rem;
+    color: var(--text);
+  }
+  .grammar-intro .ar-rule-note {
+    display: block;
+    font-family: 'Alexandria', sans-serif;
+    font-size: 0.86rem;
+    color: var(--teal-700);
+    font-weight: 700;
+    margin-top: 4px;
+  }
+  .grammar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 16px;
+  }
+  .grammar-card {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .grammar-card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .grammar-topic {
+    font-size: 1.04rem;
+    font-weight: 800;
+    color: var(--blue-800);
+  }
+  .grammar-ar {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: var(--teal-700);
+    margin-top: 2px;
+  }
+  .grammar-formula {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: var(--navy-900);
+    font-weight: 700;
+    font-size: 0.88rem;
+    padding: 7px 11px;
+    border-radius: 8px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+  .grammar-exp {
+    font-size: 0.88rem;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .grammar-ex-box {
+    background: #ffffff;
+    border: 1px dashed #94a3b8;
+    border-radius: 10px;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .grammar-ex-en {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--text);
+  }
+  .grammar-ex-ar {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+
+  .tab-btn.u-unit5 { background: linear-gradient(135deg, #f5f3ff, #ede9fe); border-color: #c4b5fd; color: #5b21b6; }
+  .tab-btn.u-unit6 { background: linear-gradient(135deg, #fff1f2, #ffe4e6); border-color: #fda4af; color: #9f1239; }
+  .tab-btn.u-unit5.active { background: linear-gradient(135deg, #6d28d9, #7c3aed); border-color: #5b21b6; color: #ffffff; box-shadow: 0 6px 16px rgba(124, 58, 237, 0.35); }
+  .tab-btn.u-unit6.active { background: linear-gradient(135deg, #be123c, #e11d48); border-color: #9f1239; color: #ffffff; box-shadow: 0 6px 16px rgba(225, 29, 72, 0.35); }
+
+  /* Real Talk Everyday Conversation Section */
+  .realtalk-section {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+    border-top: 4px solid #d97706;
+  }
+  .realtalk-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 15px;
+  }
+  .rt-card {
+    background: linear-gradient(180deg, #fffbeb 0%, #ffffff 100%);
+    border: 1px solid #fde68a;
+    border-left: 4px solid #d97706;
+    border-radius: 13px;
+    padding: 15px 17px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .rt-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(217, 119, 6, 0.12);
+  }
+  .rt-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .rt-phrase {
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: #92400e;
+  }
+  .rt-ar {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 0.94rem;
+    font-weight: 700;
+    color: var(--teal-700);
+    direction: rtl;
+    text-align: right;
+  }
+  .rt-meaning {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .rt-ex {
+    background: #ffffff;
+    border: 1px dashed #fcd34d;
+    border-radius: 9px;
+    padding: 9px 11px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .rt-ex-en {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .rt-ex-ar {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  body.hide-arabic .rt-ar,
+  body.hide-arabic .rt-ex-ar {
+    filter: blur(6px);
+    user-select: none;
+  }
+  body.hide-arabic .rt-ar:hover,
+  body.hide-arabic .rt-ex-ar:hover {
+    filter: none;
+  }
+
+
+  /* Grade 4 grammar infographic accents — layered onto the original Egypt template */
+  .grammar-section .grammar-intro{background:linear-gradient(110deg,#e0f2fe,#ecfdf5 55%,#fef3c7);border:1px solid #bae6fd;border-radius:16px;padding:14px 18px;color:#164e63;font-weight:700}
+  .grammar-section .grammar-grid{gap:14px}
+  .grammar-section .grammar-card{border:1px solid #dbeafe;border-top:5px solid #38bdf8;background:linear-gradient(160deg,#ffffff 0%,#f0f9ff 100%);box-shadow:0 10px 22px rgba(30,64,175,.08)}
+  .grammar-section .grammar-card:nth-child(4n+2){border-top-color:#34d399;background:linear-gradient(160deg,#fff 0%,#ecfdf5 100%)}
+  .grammar-section .grammar-card:nth-child(4n+3){border-top-color:#fbbf24;background:linear-gradient(160deg,#fff 0%,#fffbeb 100%)}
+  .grammar-section .grammar-card:nth-child(4n+4){border-top-color:#c084fc;background:linear-gradient(160deg,#fff 0%,#faf5ff 100%)}
+  .grammar-section .grammar-topic{font-weight:900;color:#0f3b68}
+  .grammar-section .grammar-formula{white-space:pre-line;background:#e0f2fe;border:1px dashed #7dd3fc;border-radius:12px;padding:10px 12px;color:#075985;font-weight:800}
+  .grammar-section .grammar-card:nth-child(4n+2) .grammar-formula{background:#dcfce7;border-color:#86efac;color:#166534}
+  .grammar-section .grammar-card:nth-child(4n+3) .grammar-formula{background:#fef3c7;border-color:#fcd34d;color:#92400e}
+  .grammar-section .grammar-card:nth-child(4n+4) .grammar-formula{background:#f3e8ff;border-color:#d8b4fe;color:#6b21a8}
+  .grammar-section .grammar-exp{color:#334155;font-weight:600}
+  .grammar-section .grammar-ex-box{border-radius:12px;background:rgba(255,255,255,.88);border:1px solid #e2e8f0;padding:10px}
+  .prep-example{margin-top:8px;padding-top:7px;border-top:1px dashed #cbd5e1;display:grid;gap:3px;font-size:.82rem;color:#334155}
+  .prep-example span{color:#64748b}
+  .vocab-card .word-def{display:none!important}
+
+
+/* ===== v2 theme: Falcon Word Quest ===== */
+body{background:linear-gradient(180deg,#fff7e6 0%,#e8f5ff 55%,#f1ecff 100%)!important;background-attachment:fixed}
+header.hero{background:radial-gradient(circle at 80% 15%,rgba(253,224,71,.28),transparent 40%),linear-gradient(180deg,#1e1b4b 0%,#4c1d95 40%,#be4a7a 78%,#fb923c 100%)!important;border-bottom:4px solid #fde047!important}
+.hero-waves{opacity:1!important}
+.hero-copy h1{text-shadow:0 3px 0 rgba(76,29,149,.6),0 6px 18px rgba(0,0,0,.35)}
+.section-card,.unit-banner{border-radius:26px!important;border:2px solid #ffe3a3!important}
+.section-title>span:first-child{background:linear-gradient(90deg,#fef3c7,transparent);padding:4px 14px;border-radius:999px}
+.tab-btn{border-radius:18px!important;font-weight:800!important;transition:transform .2s}
+.tab-btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.tab-btn:nth-child(1)::before{content:"✈️ "}.tab-btn:nth-child(2)::before{content:"🌳 "}.tab-btn:nth-child(3)::before{content:"🧹 "}.tab-btn:nth-child(4)::before{content:"📖 "}.tab-btn:nth-child(5)::before{content:"🎮 "}
+body[data-unit="0"] .unit-banner h2::before{content:"✈️ "}body[data-unit="1"] .unit-banner h2::before{content:"🌳 "}body[data-unit="2"] .unit-banner h2::before{content:"🧹 "}body[data-unit="3"] .unit-banner h2::before{content:"📖 "}body[data-unit="4"] .unit-banner h2::before{content:"🎮 "}
+.vocab-card{border-radius:20px!important;transition:transform .2s,box-shadow .2s}.vocab-card:hover{transform:translateY(-4px) scale(1.015)}
+.pos-tag{background:#ede9fe!important;color:#5b21b6!important}
+.rt-meaning{margin-top:8px;font-size:.86rem;background:#fffbeb;border-right:4px solid #f59e0b;padding:6px 10px;border-radius:10px;color:#78350f;direction:rtl;text-align:right}
+.mascot{position:fixed;left:14px;bottom:14px;z-index:60;display:flex;align-items:flex-end;gap:8px;pointer-events:none}
+.mascot .falcon{font-size:2.6rem;filter:drop-shadow(0 4px 6px rgba(0,0,0,.3));animation:fly 3s ease-in-out infinite}
+.mascot .bubble{background:#fff;border:2px solid #fde047;border-radius:16px 16px 16px 4px;padding:6px 12px;font-size:.8rem;font-weight:700;color:#4c1d95;direction:rtl;box-shadow:0 6px 14px rgba(0,0,0,.15)}
+@keyframes fly{50%{transform:translateY(-8px) rotate(-4deg)}}
+body.focus-mode .mascot{display:none}
+@media (prefers-reduced-motion:reduce){.mascot .falcon{animation:none}.tab-btn,.vocab-card{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg aria-hidden="true" class="hero-waves" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice"><g fill="#fff"><circle cx="120" cy="40" r="2"/><circle cx="310" cy="85" r="1.6"/><circle cx="520" cy="30" r="2.2"/><circle cx="760" cy="70" r="1.6"/><circle cx="980" cy="28" r="2"/><circle cx="1210" cy="75" r="1.8"/><circle cx="1380" cy="38" r="2.2"/></g><circle cx="1130" cy="70" r="34" fill="#fde68a"/><circle cx="1144" cy="62" r="30" fill="#4c1d95" opacity=".85"/><path d="M0 250C180 200 340 230 520 255S900 210 1100 240 1360 225 1440 215V320H0Z" fill="#fb923c" opacity=".55"/><path d="M0 285C220 245 420 275 640 290S1000 255 1200 280 1380 270 1440 262V320H0Z" fill="#f59e0b" opacity=".6"/><g stroke="#7c2d12" stroke-width="7" fill="none" stroke-linecap="round"><path d="M1290 300C1296 260 1300 235 1308 205"/></g><g fill="#15803d"><path d="M1308 205C1280 190 1262 195 1245 212C1272 202 1290 203 1308 205Z"/><path d="M1308 205C1336 190 1354 196 1372 214C1344 203 1326 203 1308 205Z"/><path d="M1308 205C1300 180 1306 165 1318 152C1318 175 1314 190 1308 205Z"/></g></svg>
+<div class="hero-inner">
+<div class="hero-copy">
+<div class="hero-badge">✦ Saudi English • Grade 4 • First Semester ✦</div>
+<h1>Top Goal 1 — Grade 4 English Reference</h1>
+<p>A complete, interactive learning and revision guide for Saudi Grade 4 Top Goal 1. Study textbook-linked vocabulary, Arabic meanings, word relationships, grammar, expressions, and clear practice across Welcome and Units 1–4. Each section includes 20 English-only multiple-choice questions with three choices and instant feedback.</p>
+<div aria-label="Unit Study Progress" class="hero-progress-wrap">
+<div class="hero-progress-top">
+<span id="heroProgressLabel">📊 Unit Progress: 0% Completed</span>
+<span class="hero-progress-pct" id="heroProgressPct">0%</span>
+</div>
+<div class="hero-progress-track">
+<div class="hero-progress-fill" id="heroProgressFill"></div>
+</div>
+</div>
+</div>
+<div aria-label="Prepared by Mr. Khalil Mohammed" class="signature-card">
+<div class="sig-row-top">
+<span class="star-gold">★</span>
+<span>Prepared by</span>
+</div>
+<div class="sig-name">Mr. Khalil Mohammed</div>
+<div class="sig-star-bottom">★</div>
+</div>
+</div>
+</header>
+<div class="controls-bar">
+<div class="controls-inner">
+<div class="unit-tabs" id="unitTabs"></div>
+<div class="tools-group">
+<div class="search-wrap">
+<button class="search-lang-btn" id="searchLangBtn" onclick="toggleSearchLang()" title="Switch Search &amp; Voice Language: English / عربي" type="button">EN</button>
+<input aria-label="Search vocabulary" class="search-box" id="searchInput" placeholder="Search English word..." type="text"/>
+<button aria-label="Voice Search" class="voice-btn" id="voiceBtn" onclick="startVoiceSearch()" title="Voice Search" type="button">🎤</button>
+</div>
+<span class="voice-status" id="voiceStatus"></span>
+<button class="tool-btn" id="accentBtn" onclick="toggleAccent()" title="Switch Pronunciation Accent (US / UK)" type="button">🇺🇸 US</button>
+<button class="tool-btn" id="speedBtn" onclick="toggleSpeed()" type="button">🐢 Speed: Normal</button>
+<button class="tool-btn" id="hideArBtn" onclick="toggleArabic()" type="button">👁️ Hide Arabic</button>
+<button class="tool-btn" id="focusBtn" onclick="toggleFocusMode()" title="Distraction-Free Study Mode" type="button">🎯 Focus</button>
+</div>
+</div>
+</div>
+
+<main class="container" id="mainContainer"></main>
+<footer class="site-footer">
+  Saudi Top Goal 1 • Grade 4 • First Semester • Prepared by <strong>Mr. Khalil Mohammed</strong> • Click any 🔊 button to hear native English pronunciation
+</footer>
+<script>
+const unitsData = [{"id":0,"tab":0,"title":"Welcome!","arTitle":"مراجعة وترحيب","vocab":[{"en":"balloons","pos":"noun • اسم","ar":"بالونات"},{"en":"bus","pos":"noun • اسم","ar":"حافلة"},{"en":"camera","pos":"noun • اسم","ar":"كاميرا"},{"en":"drums","pos":"noun • اسم","ar":"طبول"},{"en":"guitar","pos":"noun • اسم","ar":"جيتار"},{"en":"photo","pos":"noun • اسم","ar":"صورة"},{"en":"playground","pos":"noun • اسم","ar":"ساحة اللعب"},{"en":"poster","pos":"noun • اسم","ar":"ملصق"},{"en":"brilliant","pos":"adjective • صفة","ar":"رائع"},{"en":"afraid","pos":"adjective • صفة","ar":"خائف"},{"en":"dangerous","pos":"adjective • صفة","ar":"خطير"},{"en":"exciting","pos":"adjective • صفة","ar":"مثير"},{"en":"naughty","pos":"adjective • صفة","ar":"مشاغب"},{"en":"surprised","pos":"adjective • صفة","ar":"متفاجئ"},{"en":"back to school","pos":"phrase • عبارة","ar":"العودة إلى المدرسة"},{"en":"beautiful","pos":"adjective • صفة","ar":"جميل"},{"en":"celebrate","pos":"verb • فعل","ar":"يحتفل"},{"en":"celebration","pos":"noun • اسم","ar":"احتفال"},{"en":"different","pos":"adjective • صفة","ar":"مختلف"},{"en":"excellent","pos":"adjective • صفة","ar":"ممتاز"},{"en":"terrible","pos":"adjective • صفة","ar":"فظيع / سيئ جدًا"},{"en":"notebook","ar":"دفتر","pos":"noun • اسم"},{"en":"pen","ar":"قلم","pos":"noun • اسم"},{"en":"backpack","ar":"حقيبة ظهر","pos":"noun • اسم"},{"en":"friend","ar":"صديق","pos":"noun • اسم"},{"en":"teacher","ar":"معلّم / معلّمة","pos":"noun • اسم"},{"en":"learn","ar":"يتعلّم","pos":"verb • فعل"},{"en":"laugh","ar":"يضحك","pos":"verb • فعل"},{"en":"musician","ar":"موسيقي","pos":"noun • اسم"},{"en":"piano","ar":"بيانو","pos":"noun • اسم"},{"en":"instrument","ar":"آلة موسيقية","pos":"noun • اسم"},{"en":"first","pos":"ordinal number • عدد ترتيبي","ar":"الأول"},{"en":"second","pos":"ordinal number • عدد ترتيبي","ar":"الثاني"},{"en":"third","pos":"ordinal number • عدد ترتيبي","ar":"الثالث"},{"en":"fourth","pos":"ordinal number • عدد ترتيبي","ar":"الرابع"},{"en":"fifth","ar":"الخامس","pos":"ordinal number • عدد ترتيبي"},{"en":"sixth","ar":"السادس","pos":"ordinal number • عدد ترتيبي"},{"en":"seventh","pos":"ordinal number • عدد ترتيبي","ar":"السابع"},{"en":"eighth","ar":"الثامن","pos":"ordinal number • عدد ترتيبي"},{"en":"ninth","ar":"التاسع","pos":"ordinal number • عدد ترتيبي"},{"en":"tenth","ar":"العاشر","pos":"ordinal number • عدد ترتيبي"},{"en":"eleventh","pos":"ordinal number • عدد ترتيبي","ar":"الحادي عشر"},{"en":"twelfth","pos":"ordinal number • عدد ترتيبي","ar":"الثاني عشر"},{"en":"thirteenth","pos":"ordinal number • عدد ترتيبي","ar":"الثالث عشر"},{"en":"fourteenth","ar":"الرابع عشر","pos":"ordinal number • عدد ترتيبي"},{"en":"fifteenth","ar":"الخامس عشر","pos":"ordinal number • عدد ترتيبي"},{"en":"sixteenth","ar":"السادس عشر","pos":"ordinal number • عدد ترتيبي"},{"en":"seventeenth","ar":"السابع عشر","pos":"ordinal number • عدد ترتيبي"},{"en":"eighteenth","pos":"ordinal number • عدد ترتيبي","ar":"الثامن عشر"},{"en":"nineteenth","ar":"التاسع عشر","pos":"ordinal number • عدد ترتيبي"},{"en":"twentieth","pos":"ordinal number • عدد ترتيبي","ar":"العشرون"}],"synAnt":[{"word":"beautiful","syn":"pretty","ant":"ugly","ar":"جميل","synAr":"جميل / حسن","antAr":"قبيح"},{"word":"brilliant","syn":"excellent","ant":"terrible","ar":"رائع","synAr":"ممتاز","antAr":"فظيع"},{"word":"afraid","syn":"scared","ant":"brave","ar":"خائف","synAr":"خائف","antAr":"شجاع"},{"word":"dangerous","syn":"unsafe","ant":"safe","ar":"خطير","synAr":"غير آمن","antAr":"آمن"},{"word":"different","syn":"not the same","ant":"same","ar":"مختلف","synAr":"ليس نفسه","antAr":"متشابه"},{"word":"exciting","syn":"thrilling","ant":"boring","ar":"مثير","synAr":"ممتع ومشوّق","antAr":"ممل"},{"word":"dirty","syn":"unclean","ant":"clean","ar":"متسخ","synAr":"غير نظيف","antAr":"نظيف"},{"word":"naughty","syn":"badly behaved","ant":"well-behaved","ar":"مشاغب","synAr":"سيئ السلوك","antAr":"حسن السلوك"}],"derivatives":[{"verb":"celebrate","noun":"celebration","adj":"—","vAr":"يحتفل","nAr":"احتفال","aAr":"—"},{"verb":"excite","noun":"excitement","adj":"exciting","vAr":"يثير الحماس","nAr":"حماس","aAr":"مثير"},{"verb":"surprise","noun":"surprise","adj":"surprised","vAr":"يفاجئ","nAr":"مفاجأة","aAr":"متفاجئ"},{"verb":"—","noun":"beauty","adj":"beautiful","vAr":"—","nAr":"جمال","aAr":"جميل"}],"prepositions":[{"en":"in","ar":"في (داخل شيء)","example":"The pen is in my backpack.","note":"القلم في حقيبتي."},{"en":"on","ar":"على","example":"The poster is on the wall.","note":"الملصق على الجدار."},{"en":"at school","ar":"في المدرسة","example":"We are happy at school.","note":"نحن سعداء في المدرسة."},{"en":"on the playground","ar":"في ساحة اللعب","example":"The children are on the playground.","note":"الأطفال في ساحة اللعب."},{"en":"back to school","ar":"العودة إلى المدرسة","example":"We are back to school.","note":"عدنا إلى المدرسة."},{"en":"first / second / third","ar":"الأول / الثاني / الثالث","example":"My team is first.","note":"فريقي في المركز الأول."}],"grammar":{"summary":"مراجعة سريعة: وصف الأشياء، الحديث عن الماضي، وترتيب الأعداد.","arSummary":"تذكّر: نستخدم was / were للماضي، ونقارن بين الأشياء، ونكتب الأعداد الترتيبية.","rules":[{"topic":"Was / Were","ar":"كان / كانت / كانوا","formula":"I / He / She / It → WAS\nYou / We / They → WERE","note":"نستخدم was وwere للحديث عن حالة أو شيء حدث في الماضي.","example":"The game was exciting. They were happy.","exAr":"كانت اللعبة مثيرة. كانوا سعداء."},{"topic":"Comparatives & Superlatives","ar":"المقارنة والتفضيل","formula":"dangerous → more dangerous → the most dangerous\nsmall → smaller → the smallest","note":"نستخدم more قبل الصفة الطويلة للمقارنة، وthe most عند التفضيل. أما الصفات القصيرة فنضيف لها -er و-est.","example":"This game is more dangerous than that game.","exAr":"هذه اللعبة أخطر من تلك اللعبة."},{"topic":"Ordinal Numbers","ar":"الأعداد الترتيبية","formula":"1st first • 2nd second • 3rd third\n4th fourth • 5th fifth • 10th tenth","note":"توضح ترتيب الشخص أو الشيء، وليس العدد فقط.","example":"My birthday is on the fifth of May.","exAr":"عيد ميلادي في الخامس من مايو."},{"topic":"Adjectives","ar":"الصفات","formula":"adjective + noun\nThe game is + adjective","note":"الصفة تصف شخصًا أو مكانًا أو شيئًا أو شعورًا.","example":"It is a beautiful school. I am afraid.","exAr":"إنها مدرسة جميلة. أنا خائف."}]},"realTalk":[{"en":"How was your first vacation abroad?","ar":"كيف كانت أول عطلة لك في الخارج؟","meaning":"نسأل عن تجربة حدثت في الماضي، ونستخدم was مع المفرد.","example":"It was brilliant!","exAr":"كانت رائعة!"},{"en":"Excellent! And exciting!","ar":"ممتازة! ومثيرة!","meaning":"للتعبير عن الإعجاب بتجربة: نصفها بصفتين إيجابيتين.","example":"The celebration was exciting.","exAr":"كان الاحتفال مثيرًا."}],"quiz":[{"q":"Where do students learn?","opts":["At the beach","At the zoo","At school"],"ans":2,"skill":"Vocabulary","explanation":"Students learn at school."},{"q":"Which thing do you write in?","opts":["A guitar","A notebook","A camera"],"ans":1,"skill":"Vocabulary","explanation":"A notebook is for writing."},{"q":"What do you use to take a photo?","opts":["A drum","A poster","A camera"],"ans":2,"skill":"Vocabulary","explanation":"A camera takes photos."},{"q":"Which word means more than one balloon?","opts":["Balloon","Balloons","Ballooning"],"ans":1,"skill":"Vocabulary","explanation":"Add -s to make most nouns plural."},{"q":"Where can children play at school?","opts":["In a bus","In a kitchen","In a playground"],"ans":2,"skill":"Vocabulary","explanation":"A playground is a place to play."},{"q":"Which word means very good?","opts":["Afraid","Brilliant","Terrible"],"ans":1,"skill":"Vocabulary","explanation":"Brilliant means very good."},{"q":"What comes after first?","opts":["Fourth","Tenth","Second"],"ans":2,"skill":"Vocabulary","explanation":"The order is first, second, third."},{"q":"If you feel afraid, how do you feel?","opts":["Scared","Sleepy","Hungry"],"ans":0,"skill":"Vocabulary","explanation":"Afraid means scared."},{"q":"Which sentence is about the past?","opts":["I played yesterday.","I am playing.","I play now."],"ans":0,"skill":"Grammar","explanation":"Yesterday tells us the action happened in the past."},{"q":"Choose the correct word: The game was _____. I liked it.","opts":["terrible","exciting","dangerous"],"ans":1,"skill":"Grammar","explanation":"Exciting means very interesting and fun."},{"q":"Which word is the opposite of “beautiful”?","opts":["ugly","pretty","nice"],"ans":0,"explanation":"Ugly is the opposite of beautiful.","skill":"Vocabulary"},{"q":"How do you write the number 3rd?","opts":["Third","Thirteen","Three"],"ans":0,"skill":"Vocabulary","explanation":"3rd is written as third."},{"q":"Which adjective describes a place that is not clean?","opts":["Beautiful","Dirty","Excellent"],"ans":1,"skill":"Vocabulary","explanation":"Dirty means not clean."},{"q":"Choose the correct past form of is.","opts":["were","are","was"],"ans":2,"skill":"Spelling & Word Forms","explanation":"Was is the past form of is for one person or thing."},{"q":"Which word means feeling scared?","opts":["Favorite","Brilliant","Afraid"],"ans":2,"skill":"Vocabulary","explanation":"Afraid means scared."},{"q":"Choose the correct sentence.","opts":["She was happy.","She are happy.","She were happy."],"ans":0,"skill":"Grammar","explanation":"Use was with she."},{"q":"Which word means not safe?","opts":["Dangerous","Fantastic","Beautiful"],"ans":0,"skill":"Vocabulary","explanation":"Dangerous means not safe."},{"q":"What is the ordinal form of 1?","opts":["One","First","Once"],"ans":1,"skill":"Vocabulary","explanation":"The ordinal form of 1 is first."},{"q":"Choose the correct comparative form of “dangerous”.","opts":["dangerouser","more dangerous","most dangerous"],"ans":1,"skill":"Vocabulary","explanation":"Use more before a long adjective to compare two things."},{"q":"Which word means surprised?","opts":["Amazed","Tired","Naughty"],"ans":0,"skill":"Vocabulary","explanation":"Amazed has a similar meaning to surprised."}]},{"id":1,"tab":1,"title":"Unit 1 – Family Events","arTitle":"المناسبات العائلية","vocab":[{"en":"family","pos":"noun • اسم","ar":"عائلة"},{"en":"aunt","pos":"noun • اسم","ar":"عمة / خالة"},{"en":"uncle","pos":"noun • اسم","ar":"عم / خال"},{"en":"cousin","pos":"noun • اسم","ar":"ابن/ابنة العم أو الخال"},{"en":"grandson","pos":"noun • اسم","ar":"حفيد"},{"en":"granddaughter","pos":"noun • اسم","ar":"حفيدة"},{"en":"parents","pos":"noun • اسم","ar":"الوالدان"},{"en":"grown-ups","pos":"noun • اسم","ar":"البالغون"},{"en":"daughter","pos":"noun • اسم","ar":"ابنة"},{"en":"son","pos":"noun • اسم","ar":"ابن"},{"en":"kind","pos":"adjective • صفة","ar":"لطيف"},{"en":"strong","pos":"adjective • صفة","ar":"قوي"},{"en":"helpful","pos":"adjective • صفة","ar":"متعاون"},{"en":"weak","pos":"adjective • صفة","ar":"ضعيف"},{"en":"lazy","pos":"adjective • صفة","ar":"كسول"},{"en":"chatty","pos":"adjective • صفة","ar":"كثير الكلام"},{"en":"tired","pos":"adjective • صفة","ar":"متعب"},{"en":"shy","pos":"adjective • صفة","ar":"خجول"},{"en":"ancient","pos":"adjective • صفة","ar":"قديم"},{"en":"attractive","pos":"adjective • صفة","ar":"جذاب"},{"en":"create","pos":"verb • فعل","ar":"ينشئ / يبتكر"},{"en":"culture","pos":"noun • اسم","ar":"ثقافة"},{"en":"development","pos":"noun • اسم","ar":"تطور"},{"en":"fantastic","pos":"adjective • صفة","ar":"رائع جدًا"},{"en":"favorite","pos":"adjective • صفة","ar":"مفضل"},{"en":"gathering","pos":"noun • اسم","ar":"تجمع عائلي"},{"en":"grandparents","pos":"noun • اسم","ar":"الجد والجدة"},{"en":"huge","pos":"adjective • صفة","ar":"ضخم"},{"en":"husband","pos":"noun • اسم","ar":"زوج"},{"en":"kitten","pos":"noun • اسم","ar":"قطة صغيرة"},{"en":"man","pos":"noun • اسم","ar":"رجل"},{"en":"modern","pos":"adjective • صفة","ar":"حديث"},{"en":"parrot","pos":"noun • اسم","ar":"ببغاء"},{"en":"rabbit","pos":"noun • اسم","ar":"أرنب"},{"en":"site","pos":"noun • اسم","ar":"موقع"},{"en":"tourist","pos":"noun • اسم","ar":"سائح"},{"en":"wife","pos":"noun • اسم","ar":"زوجة"},{"en":"woman","pos":"noun • اسم","ar":"امرأة"},{"en":"worship","pos":"verb • فعل","ar":"يعبد"},{"en":"grandchildren","ar":"أحفاد","pos":"noun • اسم"},{"en":"family event","ar":"مناسبة عائلية","pos":"noun phrase • عبارة اسمية"},{"en":"family photo","ar":"صورة عائلية","pos":"noun phrase • عبارة اسمية"},{"en":"visitor","ar":"زائر","pos":"noun • اسم"}],"synAnt":[{"word":"kind","syn":"nice","ant":"unkind","ar":"لطيف","synAr":"طيب","antAr":"غير لطيف"},{"word":"helpful","syn":"useful","ant":"unhelpful","ar":"متعاون","synAr":"مفيد","antAr":"غير متعاون"},{"word":"strong","syn":"powerful","ant":"weak","ar":"قوي","synAr":"قوي","antAr":"ضعيف"},{"word":"lazy","syn":"idle","ant":"hard-working","ar":"كسول","synAr":"خامل","antAr":"مجتهد"},{"word":"ancient","syn":"old","ant":"modern","ar":"قديم جدًا","synAr":"قديم","antAr":"حديث"},{"word":"huge","syn":"big","ant":"tiny","ar":"ضخم","synAr":"كبير","antAr":"ضئيل"},{"word":"chatty","syn":"talkative","ant":"quiet","ar":"كثير الكلام","synAr":"ثرثار","antAr":"هادئ"},{"word":"shy","syn":"timid","ant":"confident","ar":"خجول","synAr":"خجول","antAr":"واثق"}],"derivatives":[{"verb":"attract","noun":"attraction","adj":"attractive","vAr":"يجذب","nAr":"جذب","aAr":"جذاب"},{"verb":"create","noun":"creation","adj":"creative","vAr":"يبتكر","nAr":"ابتكار","aAr":"مبدع"},{"verb":"develop","noun":"development","adj":"developed","vAr":"يطوّر","nAr":"تطور","aAr":"متطور"},{"verb":"visit","noun":"visitor","adj":"—","vAr":"يزور","nAr":"زائر","aAr":"—"},{"verb":"—","noun":"strength","adj":"strong","vAr":"—","nAr":"قوة","aAr":"قوي"}],"prepositions":[{"en":"at","ar":"عند / في (وقت محدد)","example":"We meet at seven o’clock.","note":"نلتقي عند الساعة السابعة."},{"en":"with","ar":"مع","example":"I eat with my grandparents.","note":"آكل مع أجدادي."},{"en":"in the morning","ar":"في الصباح","example":"I walk in the park in the morning.","note":"أمشي في الحديقة في الصباح."},{"en":"with your family","ar":"مع عائلتك","example":"I celebrate with my family.","note":"أحتفل مع عائلتي."},{"en":"at home","ar":"في المنزل","example":"We help at home.","note":"نساعد في المنزل."},{"en":"How often ...?","ar":"كم مرة ...؟","example":"How often do you visit your grandparents?","note":"كم مرة تزور جدّيك؟"},{"en":"Whose ...?","ar":"لمن ...؟","example":"Whose dress is this?","note":"لمن هذا الفستان؟"}],"grammar":{"summary":"نسأل عن عدد مرات حدوث الشيء، ونستخدم كلمات التكرار وضمائر الملكية.","arSummary":"كلمات التكرار تخبرنا كم مرة نفعل الشيء، وضمائر الملكية تحل محل الاسم.","rules":[{"topic":"How often ...?","ar":"السؤال عن عدد المرات","formula":"How often + do / does + subject + verb?","note":"نستخدم do مع I / you / we / they، ونستخدم does مع he / she / it.","example":"How often does she walk?","exAr":"كم مرة تمشي هي؟"},{"topic":"Adverbs of Frequency","ar":"ظروف التكرار","formula":"always • usually • sometimes • rarely • never","note":"تأتي غالبًا قبل الفعل الأساسي. always تعني دائمًا، وnever تعني أبدًا.","example":"I always help my family. She never forgets.","exAr":"أساعد عائلتي دائمًا. هي لا تنسى أبدًا."},{"topic":"Possessive Pronouns","ar":"ضمائر الملكية","formula":"mine • yours • his • hers • ours • theirs","note":"تدل على المالك وتأتي بدل الاسم حتى لا نكرره.","example":"This bag is mine. That dress is hers.","exAr":"هذه الحقيبة لي. ذلك الفستان لها."},{"topic":"Whose ...?","ar":"السؤال عن الملكية","formula":"Whose + noun + is this?\nIt is + mine / yours / his / hers.","note":"نستخدم Whose للسؤال عن صاحب الشيء.","example":"Whose book is this? It is ours.","exAr":"لمن هذا الكتاب؟ إنه لنا."}]},"realTalk":[{"en":"How often do you walk in the park?","ar":"كم مرة تمشي في الحديقة؟","meaning":"نسأل بـ How often عن عدد مرات تكرار العادة، ونجيب بـ always / usually / sometimes / never.","example":"I always walk in the morning.","exAr":"أمشي دائمًا في الصباح."},{"en":"Whose dress was that? Was it yours?","ar":"لمن كان ذلك الفستان؟ هل كان لك؟","meaning":"نسأل بـ Whose عن صاحب الشيء، ونجيب بضمير ملكية مثل hers أو yours.","example":"It was hers.","exAr":"كان لها."},{"en":"It wasn’t ours. It was theirs.","ar":"لم يكن لنا. كان لهم.","meaning":"نفي وإثبات للملكية في الماضي: wasn’t للنفي، وours / theirs ضمائر ملكية.","example":"These books are theirs.","exAr":"هذه الكتب لهم."}],"quiz":[{"q":"Your mother's sister is your _____.","opts":["aunt","cousin","uncle"],"ans":0,"skill":"Grammar","explanation":"An aunt is your mother's or father's sister."},{"q":"Your father's brother is your _____.","opts":["daughter","grandmother","uncle"],"ans":2,"skill":"Grammar","explanation":"An uncle is your parent's brother."},{"q":"Your parents are your _____.","opts":["mom and dad","children","cousins"],"ans":0,"skill":"Grammar","explanation":"Parents means mother and father."},{"q":"Your son's daughter is your _____.","opts":["aunt","granddaughter","grandson"],"ans":1,"skill":"Grammar","explanation":"A granddaughter is your son's or daughter's daughter."},{"q":"A person who talks a lot is _____.","opts":["shy","chatty","weak"],"ans":1,"skill":"Grammar","explanation":"Chatty means talking a lot."},{"q":"A person who likes to help is _____.","opts":["helpful","weak","lazy"],"ans":0,"skill":"Grammar","explanation":"Helpful means ready to help."},{"q":"The opposite of strong is _____.","opts":["chatty","kind","weak"],"ans":2,"skill":"Grammar","explanation":"Weak is the opposite of strong."},{"q":"Which word describes a nice and polite person?","opts":["shy","kind","lazy"],"ans":1,"skill":"Vocabulary","explanation":"Kind means nice and caring."},{"q":"Choose the correct question: _____ do you visit your grandma?","opts":["How many","How often","How old"],"ans":1,"skill":"Grammar","explanation":"How often asks about frequency."},{"q":"I _____ walk in the park. I do it every day.","opts":["never","rarely","always"],"ans":2,"skill":"Grammar","explanation":"Always means every time."},{"q":"She _____ plays football. She does not play it.","opts":["never","often","usually"],"ans":0,"skill":"Grammar","explanation":"Never means not at any time."},{"q":"How often _____ your uncle visit you?","opts":["are","does","do"],"ans":1,"skill":"Grammar","explanation":"Use does with he, she, and it."},{"q":"How often _____ you see your cousins?","opts":["does","is","do"],"ans":2,"skill":"Grammar","explanation":"Use do with you."},{"q":"This bag is mine. It belongs to _____.","opts":["you","her","me"],"ans":2,"skill":"Grammar","explanation":"Mine means it belongs to me."},{"q":"This is Sara's book. It is _____.","opts":["hers","his","ours"],"ans":0,"skill":"Grammar","explanation":"Hers means it belongs to her."},{"q":"These are our toys. They are _____.","opts":["yours","ours","theirs"],"ans":1,"skill":"Grammar","explanation":"Ours means they belong to us."},{"q":"That bike belongs to Ali. It is _____.","opts":["hers","ours","his"],"ans":2,"skill":"Grammar","explanation":"His means it belongs to him."},{"q":"Which word means the children of your children?","opts":["grandchildren","parents","cousins"],"ans":0,"skill":"Vocabulary","explanation":"Grandchildren are the children of your son or daughter."},{"q":"Choose the correct possessive pronoun: This dress belongs to Sara. It is ___.","opts":["hers","ours","theirs"],"ans":0,"skill":"Grammar","explanation":"Hers shows that the dress belongs to Sara."},{"q":"Which sentence is correct?","opts":["How often does you walk?","How often do you walk?","How often do she walk?"],"ans":1,"skill":"Grammar","explanation":"Use do with you: How often do you walk?"}]},{"id":2,"tab":2,"title":"Unit 2 – Chores","arTitle":"الأعمال المنزلية","vocab":[{"en":"get up","pos":"verb phrase • عبارة فعلية","ar":"ينهض من السرير"},{"en":"wake up","pos":"verb phrase • عبارة فعلية","ar":"يستيقظ"},{"en":"get dressed","pos":"verb phrase • عبارة فعلية","ar":"يرتدي ملابسه"},{"en":"get undressed","pos":"verb phrase • عبارة فعلية","ar":"يخلع ملابسه"},{"en":"catch the bus","pos":"verb phrase • عبارة فعلية","ar":"يلحق بالحافلة"},{"en":"get on the bus","pos":"verb phrase • عبارة فعلية","ar":"يركب الحافلة"},{"en":"get off the bus","pos":"verb phrase • عبارة فعلية","ar":"ينزل من الحافلة"},{"en":"set the table","pos":"verb phrase • عبارة فعلية","ar":"يجهز المائدة"},{"en":"clear the table","pos":"verb phrase • عبارة فعلية","ar":"يرفع ما على المائدة"},{"en":"take out the trash","pos":"verb phrase • عبارة فعلية","ar":"يخرج القمامة"},{"en":"wash the dishes","pos":"verb phrase • عبارة فعلية","ar":"يغسل الأطباق"},{"en":"cut the grass","pos":"verb phrase • عبارة فعلية","ar":"يقص العشب"},{"en":"feed the animals","pos":"verb phrase • عبارة فعلية","ar":"يطعم الحيوانات"},{"en":"sweep the floor","pos":"verb phrase • عبارة فعلية","ar":"يكنس الأرض"},{"en":"make the bed","pos":"verb phrase • عبارة فعلية","ar":"يرتب السرير"},{"en":"broom","pos":"noun • اسم","ar":"مكنسة"},{"en":"bucket","pos":"noun • اسم","ar":"دلو"},{"en":"comic book","pos":"noun phrase • عبارة اسمية","ar":"كتاب قصص مصورة"},{"en":"dirty","pos":"adjective • صفة","ar":"متسخ"},{"en":"dust","pos":"noun / verb • اسم / فعل","ar":"غبار"},{"en":"great","pos":"adjective • صفة","ar":"رائع"},{"en":"leaves","pos":"noun • اسم","ar":"أوراق الشجر"},{"en":"trash can","pos":"noun phrase • عبارة اسمية","ar":"سلة المهملات"},{"en":"cleanliness","ar":"النظافة","pos":"noun • اسم"},{"en":"personal hygiene","ar":"النظافة الشخصية","pos":"noun phrase • عبارة اسمية"},{"en":"soap","ar":"صابون","pos":"noun • اسم"},{"en":"warm water","ar":"ماء دافئ","pos":"noun phrase • عبارة اسمية"},{"en":"germs","ar":"جراثيم","pos":"noun • اسم"},{"en":"bacteria","ar":"بكتيريا","pos":"noun • اسم"},{"en":"infection","ar":"عدوى","pos":"noun • اسم"},{"en":"flu","ar":"إنفلونزا","pos":"noun • اسم"},{"en":"classroom","ar":"فصل دراسي","pos":"noun • اسم"},{"en":"public place","ar":"مكان عام","pos":"noun phrase • عبارة اسمية"},{"en":"dustpan","ar":"جاروف","pos":"noun • اسم"},{"en":"household chore","ar":"عمل منزلي","pos":"noun phrase • عبارة اسمية"},{"en":"wash your hands","ar":"اغسل يديك","pos":"command • جملة أمر"},{"en":"bad smell","ar":"رائحة كريهة","pos":"noun phrase • عبارة اسمية"},{"en":"clean air","ar":"هواء نظيف","pos":"noun phrase • عبارة اسمية"}],"synAnt":[{"word":"clean","syn":"tidy","ant":"dirty","ar":"نظيف","synAr":"مرتب / نظيف","antAr":"متسخ"},{"word":"wake up","syn":"get up","ant":"go to sleep","ar":"يستيقظ","synAr":"ينهض","antAr":"يذهب للنوم"},{"word":"great","syn":"excellent","ant":"terrible","ar":"رائع","synAr":"ممتاز","antAr":"سيئ جدًا"}],"derivatives":[{"verb":"wash","noun":"washing","adj":"—","vAr":"يغسل","nAr":"غسيل","aAr":"—"},{"verb":"dust","noun":"dust","adj":"dusty","vAr":"يمسح الغبار","nAr":"غبار","aAr":"مغبر"},{"verb":"infect","noun":"infection","adj":"infected","vAr":"يُعدي","nAr":"عدوى","aAr":"مصاب بالعدوى"},{"verb":"smell","noun":"smell","adj":"smelly","vAr":"يشمّ","nAr":"رائحة","aAr":"كريه الرائحة"}],"prepositions":[{"en":"under","ar":"تحت","example":"The bucket is under the table.","note":"الدلو تحت الطاولة."},{"en":"next to","ar":"بجانب","example":"The dustpan is next to the broom.","note":"الجاروف بجانب المكنسة."},{"en":"get on the bus","ar":"يركب الحافلة","example":"I get on the bus at seven.","note":"أركب الحافلة في السابعة."},{"en":"get off the bus","ar":"ينزل من الحافلة","example":"We get off the bus near school.","note":"ننزل من الحافلة بالقرب من المدرسة."},{"en":"catch the bus","ar":"يلحق بالحافلة","example":"I catch the bus every morning.","note":"ألحق بالحافلة كل صباح."},{"en":"help with chores","ar":"يساعد في الأعمال المنزلية","example":"I help with chores.","note":"أساعد في الأعمال المنزلية."},{"en":"wash with soap","ar":"يغسل بالصابون","example":"Wash your hands with soap.","note":"اغسل يديك بالصابون."}],"grammar":{"summary":"نميّز بين العادات اليومية والأفعال التي تحدث الآن، ونتعلم عرض المساعدة وطلبها.","arSummary":"المضارع البسيط للعادات، والمضارع المستمر لما يحدث الآن، وCan للعروض والطلبات.","rules":[{"topic":"Simple Present","ar":"المضارع البسيط","formula":"I / You / We / They + verb\nHe / She / It + verb-s","note":"نستخدمه للعادات والأعمال المتكررة.","example":"I sweep the floor. He feeds the animals.","exAr":"أنا أكنس الأرض. هو يطعم الحيوانات."},{"topic":"Present Progressive","ar":"المضارع المستمر","formula":"am / is / are + verb-ing","note":"نستخدمه لعمل يحدث الآن.","example":"She is washing the dishes now.","exAr":"هي تغسل الأطباق الآن."},{"topic":"Simple Present or Progressive?","ar":"عادة أم يحدث الآن؟","formula":"every day → Simple Present\nnow / at the moment → am / is / are + -ing","note":"ابحث عن كلمات الوقت لتختار الزمن الصحيح.","example":"I help every day. I am helping now.","exAr":"أساعد كل يوم. أنا أساعد الآن."},{"topic":"Can: Offers & Requests","ar":"العروض والطلبات","formula":"Can I + verb ...? (عرض مساعدة)\nCan you + verb ...? (طلب)","note":"بعد can نستخدم الفعل في صورته الأساسية دون s أو ing.","example":"Can I help you? Can you set the table?","exAr":"هل أستطيع مساعدتك؟ هل يمكنك تجهيز المائدة؟"}]},"realTalk":[{"en":"Can you please wash the dishes?","ar":"هل يمكنك غسل الأطباق من فضلك؟","meaning":"نستخدم Can you … please? لطلب المساعدة بأدب.","example":"Yes, I can.","exAr":"نعم، أستطيع."},{"en":"Can I help you?","ar":"هل أستطيع مساعدتك؟","meaning":"نستخدم Can I …? لعرض المساعدة على الآخرين.","example":"Yes, please.","exAr":"نعم، من فضلك."},{"en":"Can you help me, please?","ar":"هل يمكنك مساعدتي من فضلك؟","meaning":"طلب مساعدة مهذب، والجواب المعتاد: Of course!","example":"Of course!","exAr":"بالتأكيد!"}],"quiz":[{"q":"What do you do before a meal?","opts":["Set the table","Clear the table","Sweep the floor"],"ans":0,"skill":"Vocabulary","explanation":"Set the table means prepare it for a meal."},{"q":"You take the plates away. You _____.","opts":["cut the grass","make the bed","clear the table"],"ans":2,"skill":"Grammar","explanation":"Clear the table means remove things after a meal."},{"q":"Which chore uses a broom?","opts":["Wash the dishes","Make the bed","Sweep the floor"],"ans":2,"skill":"Vocabulary","explanation":"A broom is used to sweep the floor."},{"q":"You put rubbish outside. You _____.","opts":["take out the trash","wash the dishes","set the table"],"ans":0,"skill":"Grammar","explanation":"Take out the trash means remove rubbish."},{"q":"Which sentence tells what you do every day?","opts":["I washed the dishes yesterday.","I am washing the dishes now.","I wash the dishes every day."],"ans":2,"skill":"Grammar","explanation":"Every day shows a routine: Simple Present."},{"q":"What are they doing now?","opts":["She feeds the cat every day.","They are cleaning the kitchen now.","He gets up at six."],"ans":1,"skill":"Vocabulary","explanation":"Now shows an action happening at this moment."},{"q":"Choose the correct sentence.","opts":["She is making the bed.","She making the bed.","She is make the bed."],"ans":0,"skill":"Grammar","explanation":"Present Progressive: am/is/are + verb-ing."},{"q":"He _____ the bus every morning.","opts":["catches","catch","is catch"],"ans":0,"skill":"Grammar","explanation":"Use catches with he in the Simple Present."},{"q":"They _____ visiting Grandma now.","opts":["am","are","is"],"ans":1,"skill":"Grammar","explanation":"Use are with they."},{"q":"_____ you helping your mother now?","opts":["Do","Are","Does"],"ans":1,"skill":"Grammar","explanation":"Present Progressive question: Are + subject + -ing?"},{"q":"Can you wash the dishes? — _____.","opts":["Yes, I can.","Yes, I am.","Yes, I do."],"ans":0,"skill":"Grammar","explanation":"Answer a Can request with can or can't."},{"q":"Which question makes a request?","opts":["Can I help you?","Can you sweep the floor?","Do you like chores?"],"ans":1,"skill":"Grammar","explanation":"Can you ...? is used to make a request."},{"q":"Which question offers help?","opts":["Can I take out the trash?","Can you take out the trash?","Do you take out the trash?"],"ans":0,"skill":"Grammar","explanation":"Can I ...? can express an offer."},{"q":"Which word means the small living things that can cause illness?","opts":["leaves","buckets","germs"],"ans":2,"skill":"Vocabulary","explanation":"Germs can cause illness."},{"q":"What helps remove germs from your hands?","opts":["a comic book","a trash can","soap and warm water"],"ans":2,"skill":"Vocabulary","explanation":"Soap and warm water help remove germs."},{"q":"Which word completes the phrase: get _____?","opts":["the table","dressed","the trash"],"ans":1,"skill":"Grammar","explanation":"Get dressed means put on your clothes."},{"q":"Mom ___ dinner now.","opts":["is making","make","made"],"ans":0,"skill":"Grammar","explanation":"Use is + verb-ing for an action happening now."},{"q":"Which sentence is correct?","opts":["Does he helping now?","Is he helping now?","Are he helping now?"],"ans":1,"skill":"Grammar","explanation":"Use Is he + verb-ing?"},{"q":"Why do we wash our hands?","opts":["To make them dirty","To carry dust","To remove germs"],"ans":2,"skill":"Vocabulary","explanation":"Washing hands helps remove germs."},{"q":"Which chore is done before a meal?","opts":["Clear the table","Set the table","Wash the dishes"],"ans":1,"skill":"Vocabulary","explanation":"We set the table before eating."}]},{"id":3,"tab":3,"title":"Unit 3 – Stories","arTitle":"القصص","vocab":[{"en":"climb","pos":"verb • فعل","ar":"يتسلق"},{"en":"carry","pos":"verb • فعل","ar":"يحمل"},{"en":"drop","pos":"verb • فعل","ar":"يسقط / يُسقط"},{"en":"cry","pos":"verb • فعل","ar":"يبكي"},{"en":"laugh","pos":"verb • فعل","ar":"يضحك"},{"en":"wait","pos":"verb • فعل","ar":"ينتظر"},{"en":"jump","pos":"verb • فعل","ar":"يقفز"},{"en":"shout","pos":"verb • فعل","ar":"يصرخ"},{"en":"score","pos":"noun / verb • اسم / فعل","ar":"يسجل هدفًا"},{"en":"dream","pos":"noun / verb • اسم / فعل","ar":"يحلم"},{"en":"e-mail","pos":"noun / verb • اسم / فعل","ar":"يرسل بريدًا إلكترونيًا"},{"en":"fix","pos":"verb • فعل","ar":"يصلح"},{"en":"need","pos":"verb • فعل","ar":"يحتاج"},{"en":"plant","pos":"noun / verb • اسم / فعل","ar":"يزرع"},{"en":"water","pos":"noun / verb • اسم / فعل","ar":"يسقي"},{"en":"invite","pos":"verb • فعل","ar":"يدعو"},{"en":"stop","pos":"verb • فعل","ar":"يتوقف"},{"en":"rob","pos":"verb • فعل","ar":"يسرق"},{"en":"call","pos":"noun / verb • اسم / فعل","ar":"يتصل / ينادي"},{"en":"clap","pos":"verb • فعل","ar":"يصفق"},{"en":"mean","pos":"verb • فعل","ar":"يعني"},{"en":"nice","pos":"adjective • صفة","ar":"لطيف"},{"en":"old","pos":"adjective • صفة","ar":"كبير في السن / قديم"},{"en":"polite","pos":"adjective • صفة","ar":"مهذب"},{"en":"prefer","pos":"verb • فعل","ar":"يفضل"},{"en":"push","pos":"verb • فعل","ar":"يدفع"},{"en":"yesterday","pos":"adverb • حال/ظرف","ar":"أمس"},{"en":"young","pos":"adjective • صفة","ar":"صغير السن"},{"en":"writer","ar":"كاتب","pos":"noun • اسم"},{"en":"character","ar":"شخصية","pos":"noun • اسم"},{"en":"funny","ar":"مضحك","pos":"adjective • صفة"},{"en":"trouble","ar":"مشكلة / ورطة","pos":"noun • اسم"},{"en":"adventure","ar":"مغامرة","pos":"noun • اسم"},{"en":"imagination","ar":"خيال","pos":"noun • اسم"},{"en":"famous","ar":"مشهور","pos":"adjective • صفة"},{"en":"newspaper","ar":"جريدة","pos":"noun • اسم"},{"en":"riverboat","ar":"قارب نهري","pos":"noun • اسم"},{"en":"admire","ar":"يعجب بـ","pos":"verb • فعل"},{"en":"admired","ar":"محبوب / محل إعجاب","pos":"adjective • صفة"},{"en":"poor","ar":"فقير","pos":"adjective • صفة"},{"en":"education","ar":"تعليم","pos":"noun • اسم"},{"en":"leader","ar":"قائد","pos":"noun • اسم"},{"en":"population","ar":"سكان","pos":"noun • اسم"},{"en":"nation","ar":"أمة / دولة","pos":"noun • اسم"},{"en":"vision","ar":"رؤية / طموح","pos":"noun • اسم"},{"en":"globe","ar":"كرة أرضية / العالم","pos":"noun • اسم"}],"synAnt":[{"word":"laugh","syn":"giggle","ant":"cry","ar":"يضحك","synAr":"يقهقه","antAr":"يبكي"},{"word":"shout","syn":"yell","ant":"whisper","ar":"يصرخ","synAr":"ينادي بصوت عالٍ","antAr":"يهمس"},{"word":"nice","syn":"kind","ant":"unkind","ar":"لطيف","synAr":"طيب","antAr":"غير لطيف"},{"word":"old","syn":"ancient","ant":"new","ar":"كبير السن / قديم","synAr":"قديم جدًا","antAr":"جديد"},{"word":"prefer","syn":"like better","ant":"dislike","ar":"يفضّل","synAr":"يحب أكثر","antAr":"لا يحب"},{"word":"stop","syn":"—","ant":"go","ar":"يتوقف","synAr":"—","antAr":"يذهب / يمضي"},{"word":"young","syn":"—","ant":"old","ar":"صغير السن","synAr":"—","antAr":"كبير السن"}],"derivatives":[{"verb":"invite","noun":"invitation","adj":"—","vAr":"يدعو","nAr":"دعوة","aAr":"—"},{"verb":"imagine","noun":"imagination","adj":"imaginative","vAr":"يتخيل","nAr":"خيال","aAr":"واسع الخيال"},{"verb":"educate","noun":"education","adj":"educational","vAr":"يعلّم","nAr":"تعليم","aAr":"تعليمي"},{"verb":"laugh","noun":"laughter","adj":"—","vAr":"يضحك","nAr":"ضحك","aAr":"—"},{"verb":"admire","noun":"admiration","adj":"admired","vAr":"يعجب بـ","nAr":"إعجاب","aAr":"محل إعجاب"}],"prepositions":[{"en":"up","ar":"إلى أعلى","example":"He climbed up the tree.","note":"تسلّق الشجرة إلى أعلى."},{"en":"behind","ar":"خلف","example":"The cat hid behind the door.","note":"اختبأت القطة خلف الباب."},{"en":"wait for","ar":"ينتظر","example":"Please wait for your friend.","note":"من فضلك انتظر صديقك."},{"en":"laugh at","ar":"يضحك على","example":"Do not laugh at others.","note":"لا تضحك على الآخرين."},{"en":"invite someone to","ar":"يدعو شخصًا إلى","example":"I invite my friend to play.","note":"أدعو صديقي للعب."},{"en":"in the story","ar":"في القصة","example":"The characters are in the story.","note":"الشخصيات في القصة."},{"en":"yesterday","ar":"أمس","example":"We played yesterday.","note":"لعبنا أمس."}],"grammar":{"summary":"نستخدم الماضي البسيط للحديث عن أحداث انتهت، ونكوّن السؤال والنفي باستخدام did.","arSummary":"في السؤال والنفي نستخدم did / didn’t ثم الفعل الأساسي دون تغيير.","rules":[{"topic":"Simple Past: Affirmative","ar":"الماضي البسيط: الإثبات","formula":"regular verb + -ed\nplay → played • carry → carried\nstop → stopped","note":"بعض الأفعال منتظمة ونضيف لها ed، وقد يتغير شكل النهاية.","example":"We played yesterday. She carried the books.","exAr":"لعبنا أمس. هي حملت الكتب."},{"topic":"Irregular Verbs","ar":"الأفعال غير المنتظمة","formula":"go → went • see → saw\ntake → took • have → had","note":"هذه الأفعال لا تتبع قاعدة إضافة ed؛ احفظ شكل الماضي منها.","example":"We went shopping. He took photos.","exAr":"ذهبنا للتسوق. هو التقط صورًا."},{"topic":"Simple Past: Negative","ar":"الماضي البسيط: النفي","formula":"subject + didn’t + base verb","note":"بعد didn’t نستخدم الفعل الأساسي، وليس الماضي.","example":"I didn’t watch TV.","exAr":"لم أشاهد التلفاز."},{"topic":"Simple Past: Questions","ar":"الماضي البسيط: السؤال","formula":"Did + subject + base verb?\nYes, ... did. / No, ... didn’t.","note":"بعد Did نستخدم الفعل الأساسي.","example":"Did you play? Yes, I did.","exAr":"هل لعبت؟ نعم، لعبت."}]},"realTalk":[{"en":"What do you like to do for fun?","ar":"ماذا تحب أن تفعل للتسلية؟","meaning":"سؤال عن الهوايات، ونجيب بـ I like to + فعل.","example":"I like to climb trees.","exAr":"أحب تسلق الأشجار."},{"en":"What’s wrong?","ar":"ما المشكلة؟","meaning":"نسألها عندما نرى شخصًا حزينًا أو لديه مشكلة.","example":"I dropped my books.","exAr":"أسقطت كتبي."},{"en":"Do you prefer an old or a new story?","ar":"هل تفضل قصة قديمة أم جديدة؟","meaning":"سؤال عن التفضيل بين خيارين، ونجيب بـ I prefer …","example":"I prefer a new story.","exAr":"أفضل قصة جديدة."}],"quiz":[{"q":"Which word means go up a tree?","opts":["Drop","Climb","Cry"],"ans":1,"skill":"Vocabulary","explanation":"Climb means go up something."},{"q":"Which word means carry something?","opts":["Carry","Laugh","Shout"],"ans":0,"skill":"Vocabulary","explanation":"Carry means take something in your hands or arms."},{"q":"You are happy. You _____.","opts":["cry","drop","laugh"],"ans":2,"skill":"Grammar","explanation":"Laugh means make a happy sound."},{"q":"Which word means speak loudly?","opts":["jump","shout","wait"],"ans":1,"skill":"Vocabulary","explanation":"Shout means speak very loudly."},{"q":"The past of play is _____.","opts":["played","playd","plays"],"ans":0,"skill":"Spelling & Word Forms","explanation":"Add -ed to play: played."},{"q":"The past of score is _____.","opts":["scored","scoreing","scores"],"ans":0,"skill":"Spelling & Word Forms","explanation":"Score ends in e, so add -d."},{"q":"The past of carry is _____.","opts":["carrys","carried","carryed"],"ans":1,"skill":"Spelling & Word Forms","explanation":"Change y to i and add -ed: carried."},{"q":"Choose the correct negative sentence.","opts":["I didn't play.","I didn't played.","I not played."],"ans":0,"skill":"Grammar","explanation":"Use didn't + the base verb."},{"q":"_____ you play football yesterday?","opts":["Did","Does","Do"],"ans":0,"skill":"Grammar","explanation":"Use Did for Simple Past questions."},{"q":"Did she climb the tree? — Yes, she _____.","opts":["do","did","does"],"ans":1,"skill":"Grammar","explanation":"Short answer: Yes, she did."},{"q":"Which sentence is in the past?","opts":["I climb trees.","I climbed a tree yesterday.","I am climbing now."],"ans":1,"skill":"Grammar","explanation":"Yesterday signals the past."},{"q":"Choose the correct past form of “jump”.","opts":["jumping","jumps","jumped"],"ans":2,"skill":"Spelling & Word Forms","explanation":"The regular past form of jump is jumped."},{"q":"Which word means “to ask someone to come”?","opts":["drop","wait","invite"],"ans":2,"skill":"Vocabulary","explanation":"Invite means ask someone to come."},{"q":"Choose the correct sentence.","opts":["She didn’t cry.","She didn’t cried.","She doesn’t cried."],"ans":0,"skill":"Grammar","explanation":"After didn’t, use the base verb."},{"q":"Which word means “a person who writes books or stories”?","opts":["tourist","parent","writer"],"ans":2,"skill":"Vocabulary","explanation":"A writer writes books or stories."},{"q":"Choose the correct question about yesterday.","opts":["Do you play yesterday?","Did you play yesterday?","Are you play yesterday?"],"ans":1,"skill":"Grammar","explanation":"Did + subject + base verb."},{"q":"The past of stop is _____.","opts":["stoped","stopt","stopped"],"ans":2,"skill":"Spelling & Word Forms","explanation":"Double the final consonant: stopped."},{"q":"The past of laugh is _____.","opts":["laughd","laughing","laughed"],"ans":2,"skill":"Spelling & Word Forms","explanation":"Add -ed: laughed."},{"q":"Which word is the opposite of “laugh”?","opts":["jump","cry","wait"],"ans":1,"explanation":"Cry is the opposite of laugh.","skill":"Vocabulary"},{"q":"Which word completes the sentence? The children _____ at the funny story.","opts":["laughed","laugh","laughs"],"ans":0,"skill":"Grammar","explanation":"The past form is laughed."}]},{"id":4,"tab":4,"title":"Unit 4 – After-School Fun","arTitle":"أنشطة ما بعد المدرسة","vocab":[{"en":"inside","pos":"adverb / preposition • ظرف / حرف جر","ar":"في الداخل"},{"en":"outside","pos":"adverb / preposition • ظرف / حرف جر","ar":"في الخارج"},{"en":"take photos","pos":"verb phrase • عبارة فعلية","ar":"يلتقط الصور"},{"en":"play video games","pos":"verb phrase • عبارة فعلية","ar":"يلعب ألعاب الفيديو"},{"en":"make a model","pos":"verb phrase • عبارة فعلية","ar":"يصنع مجسمًا"},{"en":"dress up","pos":"verb phrase • عبارة فعلية","ar":"يرتدي أزياء تنكرية"},{"en":"hide","pos":"verb • فعل","ar":"يختبئ"},{"en":"play board games","pos":"verb phrase • عبارة فعلية","ar":"يلعب ألعاب الطاولة"},{"en":"texting","pos":"noun / verb • اسم / فعل","ar":"إرسال الرسائل النصية"},{"en":"vlogging","pos":"noun / verb • اسم / فعل","ar":"التدوين المرئي"},{"en":"catch the ball","pos":"verb phrase • عبارة فعلية","ar":"يمسك الكرة"},{"en":"go shopping","pos":"verb phrase • عبارة فعلية","ar":"يذهب للتسوق"},{"en":"slowly","pos":"adverb • حال/ظرف","ar":"ببطء"},{"en":"quickly","pos":"adverb • حال/ظرف","ar":"بسرعة"},{"en":"loudly","pos":"adverb • حال/ظرف","ar":"بصوت عالٍ"},{"en":"quietly","pos":"adverb • حال/ظرف","ar":"بهدوء"},{"en":"happily","pos":"adverb • حال/ظرف","ar":"بسعادة"},{"en":"carefully","pos":"adverb • حال/ظرف","ar":"بحذر"},{"en":"badly","pos":"adverb • حال/ظرف","ar":"بشكل سيئ"},{"en":"luckily","pos":"adverb • حال/ظرف","ar":"لحسن الحظ"},{"en":"listen to music","pos":"verb phrase • عبارة فعلية","ar":"يستمع إلى الموسيقى"},{"en":"play sports","pos":"verb phrase • عبارة فعلية","ar":"يمارس الرياضة"},{"en":"play the piano","pos":"verb phrase • عبارة فعلية","ar":"يعزف البيانو"},{"en":"read books","pos":"verb phrase • عبارة فعلية","ar":"يقرأ الكتب"},{"en":"run in the park","pos":"verb phrase • عبارة فعلية","ar":"يركض في الحديقة"},{"en":"see a movie","pos":"verb phrase • عبارة فعلية","ar":"يشاهد فيلمًا"},{"en":"watch TV","pos":"verb phrase • عبارة فعلية","ar":"يشاهد التلفاز"},{"en":"write stories","pos":"verb phrase • عبارة فعلية","ar":"يكتب القصص"},{"en":"weekend","ar":"عطلة نهاية الأسبوع","pos":"noun • اسم"},{"en":"last weekend","ar":"عطلة نهاية الأسبوع الماضية","pos":"noun phrase • عبارة اسمية"},{"en":"last night","ar":"الليلة الماضية","pos":"noun phrase • عبارة اسمية"},{"en":"activity","ar":"نشاط","pos":"noun • اسم"},{"en":"text message","ar":"رسالة نصية","pos":"noun phrase • عبارة اسمية"},{"en":"video blog","ar":"مدونة مرئية","pos":"noun phrase • عبارة اسمية"},{"en":"hide-and-seek","ar":"لعبة الغميضة","pos":"noun phrase • عبارة اسمية"}],"synAnt":[{"word":"quickly","syn":"fast","ant":"slowly","ar":"بسرعة","synAr":"سريعًا","antAr":"ببطء"},{"word":"quietly","syn":"silently","ant":"loudly","ar":"بهدوء","synAr":"بصمت","antAr":"بصوت عالٍ"},{"word":"happily","syn":"joyfully","ant":"sadly","ar":"بسعادة","synAr":"بفرح","antAr":"بحزن"},{"word":"carefully","syn":"cautiously","ant":"carelessly","ar":"بحذر","synAr":"بانتباه","antAr":"بإهمال"},{"word":"inside","syn":"indoors","ant":"outside","ar":"في الداخل","synAr":"داخل المكان","antAr":"في الخارج"},{"word":"outside","syn":"outdoors","ant":"inside","ar":"في الخارج","synAr":"خارج المكان","antAr":"في الداخل"},{"word":"badly","syn":"poorly","ant":"well","ar":"بشكل سيئ","synAr":"بصورة سيئة","antAr":"بشكل جيد"}],"derivatives":[{"verb":"care","noun":"care","adj":"careful","vAr":"يهتم","nAr":"عناية","aAr":"حذر"},{"verb":"play","noun":"player","adj":"playful","vAr":"يلعب","nAr":"لاعب","aAr":"مرح"},{"verb":"—","noun":"happiness","adj":"happy","vAr":"—","nAr":"سعادة","aAr":"سعيد"},{"verb":"—","noun":"luck","adj":"lucky","vAr":"—","nAr":"حظ","aAr":"محظوظ"},{"verb":"—","noun":"quietness","adj":"quiet","vAr":"—","nAr":"هدوء","aAr":"هادئ"}],"prepositions":[{"en":"between","ar":"بين","example":"I sat between my friends.","note":"جلست بين أصدقائي."},{"en":"in front of","ar":"أمام","example":"We played in front of the house.","note":"لعبنا أمام البيت."},{"en":"after school","ar":"بعد المدرسة","example":"I play board games after school.","note":"ألعب ألعاب الطاولة بعد المدرسة."},{"en":"in the park","ar":"في الحديقة","example":"We run in the park.","note":"نركض في الحديقة."},{"en":"listen to music","ar":"يستمع إلى الموسيقى","example":"I listen to music at home.","note":"أستمع إلى الموسيقى في المنزل."},{"en":"go shopping","ar":"يذهب للتسوق","example":"We went shopping yesterday.","note":"ذهبنا للتسوق أمس."},{"en":"because","ar":"لأن","example":"I stayed inside because it was raining.","note":"بقيت في الداخل لأنها كانت تمطر."}],"grammar":{"summary":"نراجع الماضي البسيط، ونتعلم الظروف والروابط لنجعل الجمل أوضح.","arSummary":"الظرف يوضح كيف حدث الفعل، وأدوات الربط تصل بين الأفكار.","rules":[{"topic":"Regular & Irregular Past Verbs","ar":"الأفعال المنتظمة وغير المنتظمة","formula":"play → played • watch → watched\ngo → went • see → saw • take → took","note":"نضيف ed للأفعال المنتظمة، أما غير المنتظمة فيتغير شكلها.","example":"I watched TV. We went shopping.","exAr":"شاهدت التلفاز. ذهبنا للتسوق."},{"topic":"Adverbs of Manner","ar":"ظروف الكيفية","formula":"quiet → quietly\nhappy → happily\ncareful → carefully","note":"توضح كيف حدث الفعل. كثير منها ينتهي بـ ly.","example":"She speaks quietly. He works carefully.","exAr":"هي تتحدث بهدوء. هو يعمل بحذر."},{"topic":"Conjunctions","ar":"أدوات الربط","formula":"and = إضافة • but = اختلاف\nbecause = سبب • so = نتيجة • when = وقت","note":"اختر أداة الربط حسب العلاقة بين الجملتين.","example":"I stayed inside because it was raining.","exAr":"بقيت في الداخل لأنها كانت تمطر."},{"topic":"Past Questions & Negatives","ar":"أسئلة ونفي الماضي","formula":"Did + subject + base verb?\nsubject + didn’t + base verb","note":"لا نضيف ed للفعل بعد did أو didn’t.","example":"Did you see a movie? I didn’t see a movie.","exAr":"هل شاهدت فيلمًا؟ لم أشاهد فيلمًا."}]},"realTalk":[{"en":"What do you like to do after school?","ar":"ماذا تحب أن تفعل بعد المدرسة؟","meaning":"سؤال عن الأنشطة بعد المدرسة، ونجيب بـ I like to + فعل.","example":"I like to play sports.","exAr":"أحب ممارسة الرياضة."},{"en":"Do you want to play a board game?","ar":"هل تريد أن تلعب لعبة طاولة؟","meaning":"دعوة لطيفة للعب، ونقبلها بـ Yes, that sounds fun.","example":"Yes, that sounds fun.","exAr":"نعم، يبدو ذلك ممتعًا."},{"en":"What did you do yesterday?","ar":"ماذا فعلت أمس؟","meaning":"سؤال عن الماضي، نجيب عنه بفعل ماضٍ مثل watched.","example":"I watched TV.","exAr":"شاهدت التلفاز."}],"quiz":[{"q":"Which activity means wear special clothes?","opts":["Hide","Text","Dress up"],"ans":2,"skill":"Vocabulary","explanation":"Dress up means wear special or different clothes."},{"q":"Which activity uses a phone to make pictures?","opts":["Make a model","Take photos","Catch the ball"],"ans":1,"skill":"Vocabulary","explanation":"Take photos means use a camera or phone."},{"q":"Which game uses a board?","opts":["Board games","Video games","Hide and seek"],"ans":0,"skill":"Vocabulary","explanation":"Board games are played on a board."},{"q":"Which word means making videos?","opts":["Shopping","Texting","Vlogging"],"ans":2,"skill":"Vocabulary","explanation":"Vlogging means making video blogs."},{"q":"Which activity can you do inside?","opts":["Play video games","Run in the park","Catch the ball outside"],"ans":0,"skill":"Vocabulary","explanation":"Playing video games is usually an inside activity."},{"q":"Choose the correct past form of go.","opts":["goed","went","goes"],"ans":1,"skill":"Spelling & Word Forms","explanation":"Go is irregular: went."},{"q":"Choose the correct past form of see.","opts":["saw","seed","seeing"],"ans":0,"skill":"Spelling & Word Forms","explanation":"See is irregular: saw."},{"q":"Choose the correct past form of take.","opts":["took","takes","taked"],"ans":0,"skill":"Spelling & Word Forms","explanation":"Take is irregular: took."},{"q":"We _____ a movie last night.","opts":["watching","watched","watch"],"ans":1,"skill":"Grammar","explanation":"Last night shows the past: watched."},{"q":"Did they play video games? — No, they _____.","opts":["don't","aren't","didn't"],"ans":2,"skill":"Grammar","explanation":"Short negative answer: No, they didn't."},{"q":"Choose the correct sentence.","opts":["I didn't go shopping.","I didn't went shopping.","I don't went shopping."],"ans":0,"skill":"Grammar","explanation":"After didn't, use go, not went."},{"q":"Which adverb means “with care”?","opts":["loudly","badly","carefully"],"ans":2,"skill":"Grammar","explanation":"Carefully means with care."},{"q":"Choose the correct connector: I was tired, ___ I went to bed.","opts":["but","so","because"],"ans":1,"skill":"Grammar","explanation":"So introduces a result."},{"q":"Which activity means making a video blog?","opts":["texting","vlogging","hiding"],"ans":1,"skill":"Vocabulary","explanation":"Vlogging means making video blogs."},{"q":"Which word means speak quietly?","opts":["loudly","quickly","quietly"],"ans":2,"skill":"Vocabulary","explanation":"Quietly means with a low voice."},{"q":"Which word is the adverb form of careful?","opts":["carefuly","carefully","carefull"],"ans":1,"skill":"Spelling & Word Forms","explanation":"Careful + ly = carefully."},{"q":"Choose the correct connector: I stayed inside _____ it was raining.","opts":["because","but","and"],"ans":0,"skill":"Grammar","explanation":"Because gives a reason."},{"q":"Choose the correct connector: I like music _____ I play the guitar.","opts":["but","because","and"],"ans":2,"skill":"Grammar","explanation":"And connects two similar ideas."},{"q":"Choose the correct connector: I like tea, _____ I don’t like coffee.","opts":["so","but","because"],"ans":1,"explanation":"But shows a difference.","skill":"Grammar"},{"q":"Which adverb completes the sentence? He runs _____. He is very fast.","opts":["quickly","quietly","badly"],"ans":0,"skill":"Grammar","explanation":"Quickly means fast."}]}];;
+
+let currentUnit = 0;
+let searchLang = "en"; // 'en' or 'ar'
+let speechRate = 1.0;
+let speechAccent = "en-US"; // 'en-US' or 'en-GB'
+let selectedAnswers = {};
+let checkedQuizzes = {};
+let flippedCards = {};
+let studiedWords = {};
+let activeRecognition = null;
+
+function escapeJs(str) {
+  return String(str).split('\\').join('\\\\').split("'").join("\\'");
+}
+
+function clearSpeakingHighlight() {
+  document.querySelectorAll(".speaking-now").forEach(el => el.classList.remove("speaking-now"));
+}
+
+function highlightElementWhileSpeaking(triggerEl) {
+  clearSpeakingHighlight();
+  if (!triggerEl) return;
+  const host = triggerEl.closest(".vocab-card, .q-card, tr, .prep-item");
+  if (host) host.classList.add("speaking-now");
+}
+
+function speakText(text, triggerEl = null, wordKey = null) {
+  if (!/[A-Za-z]/.test(String(text))) return;
+  if (wordKey) {
+    studiedWords[wordKey] = true;
+    updateHeroProgress();
+  }
+  if (!("speechSynthesis" in window)) {
+    alert("Your browser does not support text-to-speech pronunciation.");
+    return;
+  }
+  window.speechSynthesis.cancel();
+  highlightElementWhileSpeaking(triggerEl);
+
+  const cleanText = String(text).replace(/\.\.\./g, " ").replace(/\//g, " or ");
+  const utter = new SpeechSynthesisUtterance(cleanText);
+  utter.lang = speechAccent;
+
+  const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+  if (voices.length > 0) {
+    const exactVoice = voices.find(v => v.lang && v.lang.toLowerCase() === speechAccent.toLowerCase());
+    const prefixVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith(speechAccent.slice(0, 2).toLowerCase()));
+    if (exactVoice) utter.voice = exactVoice;
+    else if (prefixVoice) utter.voice = prefixVoice;
+  }
+
+  utter.rate = speechRate;
+  utter.onend = () => clearSpeakingHighlight();
+  utter.onerror = () => clearSpeakingHighlight();
+  window.speechSynthesis.speak(utter);
+}
+
+function speakQuestion(unitId, qIdx, triggerEl = null) {
+  const unit = unitsData.find(u => u.id === Number(unitId));
+  if (!unit || !unit.quiz[qIdx]) return;
+  const spoken = unit.quiz[qIdx].q.replace(/______/g, " ... ").replace(/\s+/g, " ").trim();
+  speakText(spoken, triggerEl);
+}
+
+function toggleAccent() {
+  const btn = document.getElementById("accentBtn");
+  if (speechAccent === "en-US") {
+    speechAccent = "en-GB";
+    btn.textContent = "🇬🇧 UK";
+    btn.classList.add("uk-mode");
+  } else {
+    speechAccent = "en-US";
+    btn.textContent = "🇺🇸 US";
+    btn.classList.remove("uk-mode");
+  }
+}
+
+function toggleSpeed() {
+  const btn = document.getElementById("speedBtn");
+  if (speechRate === 1.0) {
+    speechRate = 0.72;
+    btn.textContent = "🐢 Speed: Slow";
+    btn.classList.add("active-toggle");
+  } else {
+    speechRate = 1.0;
+    btn.textContent = "🐢 Speed: Normal";
+    btn.classList.remove("active-toggle");
+  }
+}
+
+function toggleArabic() {
+  const btn = document.getElementById("hideArBtn");
+  document.body.classList.toggle("hide-arabic");
+  const hidden = document.body.classList.contains("hide-arabic");
+  btn.textContent = hidden ? "👁️ Show Arabic" : "👁️ Hide Arabic";
+  btn.classList.toggle("active-toggle", hidden);
+}
+
+function toggleFocusMode() {
+  const btn = document.getElementById("focusBtn");
+  document.body.classList.toggle("focus-mode");
+  const isFocus = document.body.classList.contains("focus-mode");
+  btn.textContent = isFocus ? "🚪 Exit Focus" : "🎯 Focus";
+  btn.classList.toggle("active-toggle", isFocus);
+}
+
+function toggleFlipCard(cardKey, event) {
+  if (event && event.target && event.target.closest(".speak-btn")) return;
+  flippedCards[cardKey] = !flippedCards[cardKey];
+  studiedWords[cardKey] = true;
+  renderContent(true);
+}
+
+function updateHeroProgress() {
+  const u = unitsData.find(item => item.id === currentUnit);
+  if (!u) return;
+  const totalTasks = u.vocab.length + u.quiz.length;
+  let completedTasks = 0;
+
+  u.vocab.forEach((_, idx) => {
+    if (studiedWords[`${u.id}_v_${idx}`]) completedTasks++;
+  });
+  u.quiz.forEach((_, idx) => {
+    if (selectedAnswers[`${u.id}_${idx}`] !== undefined) completedTasks++;
+  });
+
+  const pct = totalTasks > 0 ? Math.min(100, Math.round((completedTasks / totalTasks) * 100)) : 0;
+  const labelEl = document.getElementById("heroProgressLabel");
+  const pctEl = document.getElementById("heroProgressPct");
+  const fillEl = document.getElementById("heroProgressFill");
+
+  if (labelEl) labelEl.textContent = `📊 ${u.title} Progress: ${completedTasks} / ${totalTasks} activities`;
+  if (pctEl) pctEl.textContent = `${pct}%`;
+  if (fillEl) fillEl.style.width = `${pct}%`;
+}
+
+function toggleSearchLang() {
+  searchLang = (searchLang === "en") ? "ar" : "en";
+  const langBtn = document.getElementById("searchLangBtn");
+  const input = document.getElementById("searchInput");
+  const statusEl = document.getElementById("voiceStatus");
+
+  if (activeRecognition) {
+    activeRecognition.stop();
+    activeRecognition = null;
+    document.getElementById("voiceBtn").classList.remove("listening");
+  }
+
+  if (searchLang === "ar") {
+    langBtn.textContent = "عربي";
+    langBtn.classList.add("ar-mode");
+    input.placeholder = "ابحث بالعربية عن المعنى...";
+    input.dir = "rtl";
+    statusEl.textContent = "البحث: عربي";
+  } else {
+    langBtn.textContent = "EN";
+    langBtn.classList.remove("ar-mode");
+    input.placeholder = "Search English word...";
+    input.dir = "ltr";
+    statusEl.textContent = "Search: English";
+  }
+  input.value = "";
+  renderContent();
+}
+
+function startVoiceSearch() {
+  const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const voiceBtn = document.getElementById("voiceBtn");
+  const statusEl = document.getElementById("voiceStatus");
+
+  if (!SpeechRec) {
+    statusEl.textContent = searchLang === "ar" ? "المتصفح لا يدعم الصوت" : "Voice not supported";
+    return;
+  }
+
+  if (window.location.protocol === "file:") {
+    statusEl.textContent = searchLang === "ar" ? "افتح عبر HTTPS أو خادم للميكروفون" : "Use HTTPS / server for mic";
+  }
+
+  if (activeRecognition) {
+    activeRecognition.stop();
+    activeRecognition = null;
+    voiceBtn.classList.remove("listening");
+    return;
+  }
+
+  const rec = new SpeechRec();
+  activeRecognition = rec;
+  rec.lang = (searchLang === "ar") ? "ar-EG" : "en-US";
+  rec.interimResults = false;
+  rec.maxAlternatives = 1;
+
+  voiceBtn.classList.add("listening");
+  statusEl.textContent = (searchLang === "ar") ? "جاري الاستماع..." : "Listening...";
+
+  rec.onresult = (event) => {
+    const transcript = event.results[0][0].transcript.trim();
+    const input = document.getElementById("searchInput");
+    input.value = transcript;
+    statusEl.textContent = `"${transcript}"`;
+    renderContent();
+  };
+
+  rec.onerror = (event) => {
+    const err = event && event.error ? event.error : "unknown";
+    if (err === "not-allowed" || err === "service-not-allowed") {
+      statusEl.textContent = searchLang === "ar" ? "اسمح بالوصول للميكروفون" : "Allow microphone permission";
+    } else if (err === "no-speech") {
+      statusEl.textContent = searchLang === "ar" ? "لم يُلتقط صوت — تحدّث بوضوح" : "No speech detected";
+    } else if (err === "audio-capture") {
+      statusEl.textContent = searchLang === "ar" ? "لا يوجد ميكروفون متاح" : "No microphone found";
+    } else if (err === "network") {
+      statusEl.textContent = searchLang === "ar" ? "تحقق من اتصال الإنترنت" : "Network error";
+    } else {
+      statusEl.textContent = searchLang === "ar" ? "تعذر التعرف على الصوت" : "Voice recognition error";
+    }
+  };
+
+  rec.onend = () => {
+    voiceBtn.classList.remove("listening");
+    activeRecognition = null;
+  };
+
+  try {
+    rec.start();
+  } catch (e) {
+    voiceBtn.classList.remove("listening");
+    activeRecognition = null;
+    statusEl.textContent = searchLang === "ar" ? "تعذر تشغيل الميكروفون" : "Could not start mic";
+  }
+}
+
+function renderTabs() {
+  const tabsEl = document.getElementById("unitTabs");
+  tabsEl.innerHTML = unitsData.map(u => {
+    const unitClass = u.id === 4 ? "u-expansion" : `u-unit${u.id < 4 ? u.id + 1 : u.id}`;
+    return `
+      <button type="button" class="tab-btn ${unitClass} ${u.id === currentUnit ? "active" : ""}" onclick="selectUnit('${u.id}')">
+        ${u.title}
+      </button>
+    `;
+  }).join("");
+}
+
+function selectUnit(id) {
+  currentUnit = Number(id);
+  document.getElementById("searchInput").value = "";
+  document.getElementById("voiceStatus").textContent = "";
+  renderTabs();
+  renderContent();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function chooseOption(unitId, qIdx, optIdx) {
+  if (checkedQuizzes[unitId]) return;
+  selectedAnswers[`${unitId}_${qIdx}`] = optIdx;
+  renderContent(true);
+}
+
+function checkMyAnswers(unitId) {
+  checkedQuizzes[unitId] = true;
+  renderContent(true);
+}
+
+function retryMistakesOnly(unitId) {
+  const unit = unitsData.find(u => u.id === Number(unitId));
+  if (!unit) return;
+  let firstMistakeIdx = -1;
+  unit.quiz.forEach((q, idx) => {
+    const chosen = selectedAnswers[`${unitId}_${idx}`];
+    if (chosen !== q.ans) {
+      delete selectedAnswers[`${unitId}_${idx}`];
+      if (firstMistakeIdx === -1) firstMistakeIdx = idx;
+    }
+  });
+  delete checkedQuizzes[unitId];
+  renderContent(true);
+  if (firstMistakeIdx !== -1) {
+    const targetEl = document.getElementById(`qcard_${unitId}_${firstMistakeIdx}`);
+    if (targetEl) targetEl.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+}
+
+function resetQuiz(unitId) {
+  const unit = unitsData.find(u => u.id === Number(unitId));
+  if (!unit) return;
+  unit.quiz.forEach((_, idx) => {
+    delete selectedAnswers[`${unitId}_${idx}`];
+  });
+  delete checkedQuizzes[unitId];
+  renderContent(true);
+}
+
+function getFeedbackMessage(pct) {
+  if (pct === 100) return "ممتاز جداً! إتقان كامل بنسبة 100% — عمل رائع ومشرّف.";
+  if (pct >= 80) return "أداء متميز جداً! راجع النقاط البسيطة لتصل إلى الدرجة الكاملة.";
+  if (pct >= 60) return "مستوى جيد! أعد قراءة الكلمات والمرادفات ثم جرّب الاختبار مرة أخرى.";
+  return "بداية جيدة! استمع للكلمات ببطء وراجع معانيها ثم أعد المحاولة بثقة.";
+}
+
+function renderContent(keepScroll = false) {
+  const scrollY = window.scrollY;
+  const query = document.getElementById("searchInput").value.trim().toLowerCase();
+  const container = document.getElementById("mainContainer");
+
+  if (query.length > 0) {
+    let html = `
+      <div class="unit-banner">
+        <div>
+          <h2>Search Results for "${query}"</h2>
+          <span class="ar-subtitle">نتائج البحث في مفردات الوحدات والتعبيرات</span>
+        </div>
+      </div>
+    `;
+    let totalMatches = 0;
+
+    unitsData.forEach(u => {
+      const allItems = [
+        ...u.vocab,
+        ...(u.realTalk || []).map(rt => ({ en: rt.en, pos: "Real Talk", ar: rt.ar }))
+      ];
+      const matched = allItems.filter(v => {
+        if (searchLang === "ar") {
+          return v.ar.toLowerCase().includes(query);
+        }
+        return v.en.toLowerCase().includes(query);
+      });
+      if (matched.length > 0) {
+        totalMatches += matched.length;
+        html += `
+          <div class="section-card">
+            <div class="section-title">
+              <span>${u.title}</span>
+              <span class="section-tag">${matched.length} result(s)</span>
+            </div>
+            <div class="vocab-grid">
+              ${matched.map(v => `
+                <div class="vocab-card">
+                  <div>
+                    <div class="vocab-top">
+                      <div><span class="word-en">${v.en}</span><span class="pos-tag">${v.pos}</span></div>
+                      <button type="button" class="speak-btn" onclick="speakText('${escapeJs(v.en)}', this)">🔊 Listen</button>
+                    </div>
+                    <div class="word-ar">${v.ar}</div>
+                  </div>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      }
+    });
+
+    if (totalMatches === 0) {
+      html += `<div class="section-card"><p>No matching words found for "<strong>${query}</strong>". Try another word or use the 🎤 voice search button.</p></div>`;
+    }
+
+    container.innerHTML = html;
+    updateHeroProgress();
+    return;
+  }
+
+  const u = unitsData.find(item => item.id === currentUnit);
+  const isChecked = !!checkedQuizzes[u.id];
+
+  let answeredCount = 0;
+  let correctCount = 0;
+  let mistakeItems = [];
+
+  u.quiz.forEach((q, idx) => {
+    const chosen = selectedAnswers[`${u.id}_${idx}`];
+    if (chosen !== undefined) answeredCount++;
+    if (isChecked) {
+      if (chosen === q.ans) {
+        correctCount++;
+      } else {
+        mistakeItems.push({
+          idx,
+          q: q.q,
+          chosenText: chosen !== undefined ? q.opts[chosen] : "Not answered",
+          correctText: q.opts[q.ans]
+        });
+      }
+    }
+  });
+
+  const pct = u.quiz.length > 0 ? Math.round((correctCount / u.quiz.length) * 100) : 0;
+
+  container.innerHTML = `
+    <div class="unit-banner">
+      <div>
+        <h2>${u.title}</h2>
+        <span class="ar-subtitle">${u.arTitle}</span>
+      </div>
+      <div class="unit-stats">
+        <span class="stat-pill">📚 ${u.vocab.length} Vocabulary Items</span>
+        <span class="stat-pill">🔄 ${u.synAnt.length} Syn / Ant Rows</span>
+        <span class="stat-pill">💬 ${(u.realTalk || []).length} Real Talk</span>
+        <span class="stat-pill">🧩 ${u.derivatives.length} Word Families (Enrichment)</span>
+        <span class="stat-pill">📝 ${u.quiz.length} Quiz Questions</span>
+      </div>
+    </div>
+
+    <section class="section-card">
+      <div class="section-title">
+        <span>1. Unit Vocabulary (مفردات الوحدة)</span>
+        <span class="section-tag">Official list • Click Card to Flip • Click 🔊 to Listen</span>
+      </div>
+      <div class="vocab-grid">
+        ${u.vocab.map((v, vIdx) => {
+          const cardKey = `${u.id}_v_${vIdx}`;
+          const isFlipped = !!flippedCards[cardKey];
+          const isStudied = !!studiedWords[cardKey];
+          return `
+            <div class="vocab-card ${isFlipped ? "flipped" : ""}" onclick="toggleFlipCard('${cardKey}', event)">
+              <div>
+                <div class="vocab-top">
+                  <div><span class="word-en">${v.en}</span><span class="pos-tag">${v.pos}</span></div>
+                  <button type="button" class="speak-btn" onclick="speakText('${escapeJs(v.en)}', this, '${cardKey}')">🔊</button>
+                </div>
+                <div class="word-ar">${v.ar}</div>
+              </div>
+              <div class="card-flip-hint">
+                <span>${isFlipped ? "🔊 Listen and review" : "🔊 Listen and review"}</span>
+                ${isStudied ? `<span class="mastered-badge">✓ Reviewed</span>` : ""}
+              </div>
+            </div>
+          `;
+        }).join("")}
+      </div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-title">
+        <span>2. Synonyms &amp; Antonyms (المترادفات والمتضادات بالمعنى)</span>
+        <span class="section-tag">Synonym • Antonym • Arabic Meaning</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Word (الكلمة)</th>
+              <th>Synonym (المرادف ومعناه)</th>
+              <th>Antonym (المضاد ومعناه)</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${u.synAnt.map(row => `
+              <tr>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${row.word}</strong><span class="ar-inline">${row.ar}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(row.word)}', this)">🔊</button>
+                  </div>
+                </td>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${row.syn}</strong><span class="ar-inline">${row.synAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(row.syn)}', this)">🔊</button>
+                  </div>
+                </td>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${row.ant}</strong><span class="ar-inline">${row.antAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(row.ant)}', this)">🔊</button>
+                  </div>
+                </td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-title">
+        <span>3. Word Families &amp; Derivatives (Enrichment) (المشتقات اللغوية)</span>
+        <span class="section-tag">Related word forms • Verb • Noun • Adjective</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Verb (الفعل)</th>
+              <th>Noun (الاسم)</th>
+              <th>Adjective (الصفة)</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${u.derivatives.map(d => `
+              <tr>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${d.verb}</strong><span class="ar-inline">${d.vAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(d.verb)}', this)">🔊</button>
+                  </div>
+                </td>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${d.noun}</strong><span class="ar-inline">${d.nAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(d.noun)}', this)">🔊</button>
+                  </div>
+                </td>
+                <td>
+                  <div class="cell-flex">
+                    <div><strong>${d.adj}</strong><span class="ar-inline">${d.aAr}</span></div>
+                    <button type="button" class="speak-btn" onclick="speakText('${escapeJs(d.adj)}', this)">🔊</button>
+                  </div>
+                </td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-title">
+        <span>4. Prepositions &amp; Useful Phrases (حروف الجر وعبارات مفيدة)</span>
+        <span class="section-tag">Unit-linked prepositions • Expressions • Examples</span>
+      </div>
+      <div class="prep-grid">
+        ${u.prepositions.map(p => `
+          <div class="prep-item">
+            <div>
+              <div class="prep-en">${p.en}</div>
+              <div class="prep-ar">${p.ar}</div>
+              <div class="prep-example"><strong>${p.example || ''}</strong><span>${p.note || ''}</span></div>
+            </div>
+            <button type="button" class="speak-btn" onclick="speakText('${escapeJs(p.en)}', this)">🔊</button>
+          </div>
+        `).join("")}
+      </div>
+    </section>
+
+    
+    
+    <section class="realtalk-section">
+      <div class="section-title">
+        <span>5. Real Talk — Everyday Conversation Expressions (تعبيرات المحادثة الواقعية في المنهج)</span>
+        <span class="section-tag" style="background:#fef3c7;color:#92400e;">Real Talk • Meanings • Spoken Examples</span>
+      </div>
+      <div class="realtalk-grid">
+        ${(u.realTalk || []).map(rt => `
+          <div class="rt-card">
+            <div>
+              <div class="rt-top">
+                <div class="rt-phrase">“${rt.en}”</div>
+                <button type="button" class="speak-btn" onclick="speakText('${escapeJs(rt.en)}', this)">🔊</button>
+              </div>
+              <div class="rt-ar">${rt.ar}</div>${rt.meaning ? `<div class="rt-meaning">💡 ${rt.meaning}</div>` : ""}
+
+            </div>
+            <div class="rt-ex">
+              <div>
+                <div class="rt-ex-en">${rt.example}</div>
+                <div class="rt-ex-ar">${rt.exAr}</div>
+              </div>
+              <button type="button" class="speak-btn" onclick="speakText('${escapeJs(rt.example)}', this)">🔊</button>
+            </div>
+          </div>
+        `).join("")}
+      </div>
+    </section>
+
+    <section class="grammar-section">
+      <div class="section-title">
+        <span>6. Core Unit Grammar &amp; Usage (Saudi Grade 4 • Top Goal 1)</span>
+        <span class="section-tag">Rules • Structure • Examples</span>
+      </div>
+      ${u.grammar ? `
+        <div class="grammar-intro">
+          <div><strong>الفكرة ببساطة:</strong> ${u.grammar.arSummary}</div>
+        </div>
+        <div class="grammar-grid">
+          ${u.grammar.rules.map(r => `
+            <div class="grammar-card">
+              <div>
+                <div class="grammar-card-top">
+                  <div>
+                    <div class="grammar-topic">${r.topic}</div>
+                    <div class="grammar-ar">${r.ar}</div>
+                  </div>
+                  <button type="button" class="speak-btn" onclick="speakText('${escapeJs(r.topic + '. ' + r.example)}', this)">🔊</button>
+                </div>
+                <div class="grammar-formula" style="margin-top:8px;">${r.formula}</div>
+                <div class="grammar-exp" style="margin-top:8px;">${r.note}</div>
+              </div>
+              <div class="grammar-ex-box">
+                <div>
+                  <div class="grammar-ex-en">${r.example}</div>
+                  <div class="grammar-ex-ar">${r.exAr}</div>
+                </div>
+                <button type="button" class="speak-btn" onclick="speakText('${escapeJs(r.example)}', this)">🔊</button>
+              </div>
+            </div>
+          `).join("")}
+        </div>
+      ` : ""}
+    </section>
+
+    <section class="quiz-box">
+      <div class="quiz-header">
+        <h3>📝 ${u.title} — 20-Question Assessment</h3>
+        <div class="progress-pill">Answered: ${answeredCount} / ${u.quiz.length}</div>
+      </div>
+
+      ${u.quiz.map((q, qIdx) => {
+        const chosen = selectedAnswers[`${u.id}_${qIdx}`];
+        let cardClass = "q-card";
+        let feedbackHtml = "";
+
+        if (isChecked) {
+          if (chosen === undefined) {
+            cardClass += " card-unanswered";
+            feedbackHtml = `<div class="q-feedback" style="color:#b45309;">Unanswered — Correct answer: <strong>${q.opts[q.ans]}</strong></div>`;
+          } else if (chosen === q.ans) {
+            cardClass += " card-correct";
+            feedbackHtml = `<div class="q-feedback" style="color:var(--success);">✔ Correct!</div>`;
+          } else {
+            cardClass += " card-wrong";
+            feedbackHtml = `<div class="q-feedback" style="color:var(--danger);">✘ Incorrect — Correct answer: <strong>${q.opts[q.ans]}</strong></div>`;
+          }
+          if (q.explanation) feedbackHtml += `<div class="q-explanation"><strong>${q.skill || 'Learning skill'}:</strong> ${q.explanation}</div>`;
+        }
+
+        return `
+          <div class="${cardClass}" id="qcard_${u.id}_${qIdx}">
+            <div class="q-top">
+              <div class="q-text">${qIdx + 1}. ${q.q}</div>
+              <button type="button" class="speak-btn" onclick="speakQuestion('${u.id}', ${qIdx}, this)" title="Listen to question">🔊</button>
+            </div>
+            <div class="options-grid">
+              ${q.opts.map((opt, optIdx) => {
+                let btnClass = "opt-btn";
+                if (!isChecked && chosen === optIdx) {
+                  btnClass += " selected";
+                } else if (isChecked) {
+                  if (optIdx === q.ans) btnClass += " correct-ans";
+                  else if (optIdx === chosen && chosen !== q.ans) btnClass += " wrong-ans";
+                }
+                return `
+                  <button type="button" class="${btnClass}" ${isChecked ? "disabled" : ""} onclick="chooseOption('${u.id}', ${qIdx}, ${optIdx})">
+                    ${String.fromCharCode(65 + optIdx)}) ${opt}
+                  </button>
+                `;
+              }).join("")}
+            </div>
+            ${feedbackHtml}
+          </div>
+        `;
+      }).join("")}
+
+      <div class="quiz-actions">
+        <button type="button" class="check-btn" onclick="checkMyAnswers('${u.id}')">✅ Check My Answers</button>
+        <button type="button" class="reset-btn" onclick="resetQuiz('${u.id}')">🔄 Reset Quiz</button>
+      </div>
+
+      ${isChecked ? `
+        <div class="result-banner">
+          <div class="result-score">Your Score: ${correctCount} / ${u.quiz.length} (${pct}%)</div>
+          <div class="result-msg">${getFeedbackMessage(pct)}</div>
+        </div>
+        ${mistakeItems.length > 0 ? `
+          <div class="mistakes-bank">
+            <div class="mistakes-bank-header">
+              <h4>🎯 Automatic Mistakes Review Bank (${mistakeItems.length} item${mistakeItems.length > 1 ? "s" : ""} to master)</h4>
+              <button type="button" class="retry-mistakes-btn" onclick="retryMistakesOnly('${u.id}')">🔁 Retry Mistakes Only</button>
+            </div>
+            ${mistakeItems.map(m => `
+              <div class="mistake-item">
+                <div class="mistake-q">Q${m.idx + 1}. ${m.q}</div>
+                <div class="mistake-meta">
+                  <span style="color:#b91c1c;">✘ Your choice: ${m.chosenText}</span>
+                  <span style="color:#15803d;">✔ Correct answer: ${m.correctText}</span>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        ` : ""}
+      ` : ""}
+    </section>
+  `;
+
+  updateHeroProgress();
+
+  if (keepScroll) {
+    window.scrollTo(0, scrollY);
+  }
+}
+
+document.getElementById("searchInput").addEventListener("input", () => {
+  document.getElementById("voiceStatus").textContent = "";
+  renderContent();
+});
+
+
+/* ===== v2: state, progress, accessibility, mascot ===== */
+const SKEY="tg1_g4_s1_v2";
+function saveState(){try{localStorage.setItem(SKEY,JSON.stringify({sa:selectedAnswers,cq:checkedQuizzes,fc:flippedCards,sw:studiedWords,cu:currentUnit}));}catch(e){}}
+function loadState(){try{const o=JSON.parse(localStorage.getItem(SKEY)||"null");if(!o)return;Object.assign(selectedAnswers,o.sa||{});Object.assign(checkedQuizzes,o.cq||{});Object.assign(flippedCards,o.fc||{});Object.assign(studiedWords,o.sw||{});if(typeof o.cu==="number")currentUnit=o.cu;}catch(e){}}
+function overallStats(){let t=0,c=0;unitsData.forEach(u=>{t+=u.vocab.length+u.quiz.length;u.vocab.forEach((_,i)=>{if(studiedWords[`${u.id}_v_${i}`])c++;});u.quiz.forEach((_,i)=>{if(selectedAnswers[`${u.id}_${i}`]!==undefined)c++;});});return{t,c,pct:t?Math.round(c/t*100):0};}
+function updateHeroProgress(){
+  const u=unitsData.find(x=>x.id===currentUnit);if(!u)return;
+  const tot=u.vocab.length+u.quiz.length;let done=0;
+  u.vocab.forEach((_,i)=>{if(studiedWords[`${u.id}_v_${i}`])done++;});
+  u.quiz.forEach((_,i)=>{if(selectedAnswers[`${u.id}_${i}`]!==undefined)done++;});
+  const pct=tot?Math.min(100,Math.round(done/tot*100)):0,o=overallStats();
+  const a=document.getElementById("heroProgressLabel"),b=document.getElementById("heroProgressPct"),f=document.getElementById("heroProgressFill");
+  if(a)a.textContent=`🗺️ ${u.title}: ${done} / ${tot}  •  الفصل كاملًا: ${o.pct}%`;
+  if(b)b.textContent=pct+"%";if(f)f.style.width=pct+"%";
+  const stars=Object.keys(studiedWords).length+Object.keys(selectedAnswers).length;
+  const msg=o.pct>=100?"بطل الكلمات! 🏆":o.pct>=60?"اقتربت من القمة!":o.pct>=25?"تتقدم بسرعة، أحسنت!":"هيا نبدأ الرحلة!";
+  const m=document.getElementById("mascotMsg");if(m)m.innerHTML=`<b>⭐ ${stars}</b><br>${msg}`;
+}
+const __rc=renderContent;
+renderContent=function(k){__rc(k);document.body.dataset.unit=currentUnit;
+  document.querySelectorAll(".word-ar,.ar-inline,.prep-ar,.rt-ar,.rt-ex-ar,.rt-meaning,.ar-subtitle,.grammar-intro").forEach(e=>e.setAttribute("lang","ar"));
+  document.querySelectorAll(".speak-btn:not([aria-label])").forEach(e=>e.setAttribute("aria-label","Listen to pronunciation"));
+  saveState();};
+(function(){const m=document.createElement("div");m.className="mascot";m.innerHTML='<div class="bubble" id="mascotMsg"></div><div class="falcon" aria-hidden="true">🦅</div>';document.body.appendChild(m);})();
+loadState();
+renderTabs();
+renderContent();
+
+</script>
+</body>
+</html>
